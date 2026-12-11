@@ -1,0 +1,2606 @@
+[
+  {
+    "id": "computador-muito-lento",
+    "slug": "computador-muito-lento",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O computador está muito lento",
+    "shortDescription": "Saiba porque o computador demora a abrir programas ou responder e como libertar memória e reduzir aplicações no arranque.",
+    "description": "Um computador lento demora muito tempo a iniciar o sistema, bloqueia ao alternar entre janelas ou apresenta atrasos ao escrever e abrir programas. Na maioria dos casos, este comportamento resulta de demasiados programas a iniciar em segundo plano, disco quase cheio ou falta de memória RAM disponível.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Muitos programas configurados para abrir automaticamente ao ligar o computador.",
+      "Pouco espaço livre no disco principal (especialmente abaixo de 10% livre).",
+      "Demasiados separadores do navegador ou aplicações pesadas abertas ao mesmo tempo.",
+      "Software malicioso (malware) ou extensão problemática a consumir processador.",
+      "Actualizações do sistema em curso ou disco mecânico antigo com elevada utilização."
+    ],
+    "symptoms": [
+      "Arranque superior a vários minutos após ligar o equipamento.",
+      "Cursor do rato a parar momentaneamente ou janelas com aviso 'Não responde'.",
+      "Ventoinha a trabalhar com ruído constante mesmo em tarefas simples."
+    ],
+    "recommendedSolutions": [
+      "Desactivar programas desnecessários no arranque através do Gestor de Tarefas.",
+      "Encerrar aplicações que estejam a consumir muita memória RAM ou CPU.",
+      "Libertar espaço em disco removendo ficheiros temporários.",
+      "Efectuar uma análise de segurança com o Microsoft Defender."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Identificar programas que consomem mais recursos",
+        "whereToClick": "Prima simultaneamente as teclas Ctrl + Shift + Esc no teclado.",
+        "whatToLookFor": "A janela 'Gestor de Tarefas' e, se estiver minimizada, clique em 'Mais detalhes'.",
+        "whatToSelect": "No separador 'Processos', clique no cabeçalho da coluna 'Memória' ou 'CPU' para ordenar do maior para o menor.",
+        "nextAction": "Se vir uma aplicação aberta que não precisa de usar (como um jogo ou editor pesado), seleccione-a e clique em 'Terminar tarefa'.",
+        "expectedResult": "Liberta imediatamente memória RAM e reduz a carga do processador."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Desactivar aplicações desnecessárias no arranque",
+        "whereToClick": "No mesmo Gestor de Tarefas, clique no separador 'Aplicações de arranque' (ou 'Arranque').",
+        "whatToLookFor": "Programas com 'Impacto no arranque' marcado como 'Elevado' ou 'Médio' que não precisa logo ao ligar o PC.",
+        "whatToSelect": "Clique com o botão direito do rato sobre esses programas (ex.: aplicações de música, plataformas de jogos) e escolha 'Desactivar'.",
+        "nextAction": "Não desactive o Windows Security nem os controladores de áudio ou do fabricante.",
+        "expectedResult": "Nos próximos arranques, o computador ligará mais depressa e com mais memória livre."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Libertar espaço com a Limpeza de Disco e reiniciar",
+        "whereToClick": "Clique no menu Iniciar, escreva 'Armazenamento' e abra 'Definições de armazenamento'.",
+        "whatToLookFor": "A opção 'Ficheiros temporários'.",
+        "whatToSelect": "Marque 'Ficheiros temporários' e 'Reciclagem' (confirme antes que não precisa de nada lá dentro) e clique em 'Remover ficheiros'.",
+        "nextAction": "Após terminar, clique em Iniciar > Ligar/Desligar > 'Reiniciar' para aplicar todas as melhorias.",
+        "expectedResult": "O sistema ganha espaço de trabalho e volta a responder com maior fluidez."
+      }
+    ],
+    "safetyWarnings": [
+      "No Gestor de Tarefas, não termine processos do sistema (como 'System', 'explorer.exe' ou serviços da Microsoft), pois pode provocar bloqueio momentâneo.",
+      "Antes de esvaziar a Reciclagem, verifique se não apagou documentos por engano."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 a 15 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Sugestões para melhorar o desempenho do PC no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Dell Support — Como melhorar o desempenho lento do computador",
+        "url": "https://www.dell.com/support/home/pt-pt"
+      }
+    ],
+    "keywords": ["lento", "lentidão", "travar", "demora", "arranque", "ram", "cpu"],
+    "relatedIds": ["disco-cheio", "computador-aquece-muito", "programa-deixou-responder"],
+    "isFrequent": true
+  },
+  {
+    "id": "computador-nao-liga",
+    "slug": "computador-nao-liga",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O computador não liga",
+    "shortDescription": "Verificações seguras de energia, tomada, carregador e reinício eléctrico quando o PC não dá sinal de vida.",
+    "description": "Quando o computador não reage ao premir o botão de energia — não acendem luzes nem giram ventoinhas — ou acende luzes mas não mostra imagem, o problema costuma estar na alimentação eléctrica, bateria descarregada ou acumulação de carga residual.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Tomada eléctrica sem corrente ou extensão desligada.",
+      "Cabo de alimentação ou carregador mal encaixado ou danificado.",
+      "Bateria do portátil completamente descarregada ou acumulação de energia residual.",
+      "Monitor desligado ou cabo de vídeo solto (em computadores de secretária)."
+    ],
+    "symptoms": [
+      "Nenhuma luz indicadora acende ao premir o botão de energia.",
+      "O LED de energia acende brevemente e apaga-se de imediato.",
+      "As ventoinhas funcionam, mas o ecrã permanece totalmente escuro."
+    ],
+    "recommendedSolutions": [
+      "Testar a tomada eléctrica e confirmar as ligações do carregador.",
+      "Executar uma descarga de energia residual (Hard Reset).",
+      "Verificar o cabo do monitor ou testar com um ecrã externo."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Confirmar tomada, cabos e luz indicadora do carregador",
+        "whereToClick": "Inspeccione a tomada da parede, a extensão eléctrica e a ficha ligada ao computador.",
+        "whatToLookFor": "Se a luz LED do transformador (quando existe) acende e se os cabos estão firmes sem dobras ou cortes.",
+        "whatToSelect": "Ligue o carregador directamente a uma tomada de parede que saiba estar a funcionar (teste ligando um candeeiro ou telemóvel).",
+        "nextAction": "Num PC de secretária, verifique se o interruptor atrás da fonte de alimentação está na posição 'I' (ligado).",
+        "expectedResult": "Garante que chega corrente eléctrica estável ao equipamento."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Executar descarga de energia residual (Reinício eléctrico)",
+        "whereToClick": "Desligue o carregador ou cabo de alimentação da tomada e retire quaisquer pens USB ou discos externos.",
+        "whatToLookFor": "O botão de energia do computador (e, se o portátil tiver bateria removível, a patilha inferior da bateria).",
+        "whatToSelect": "Com o equipamento desligado da corrente, mantenha o botão de energia premido durante 20 a 30 segundos seguidos.",
+        "nextAction": "Ligue novamente o carregador à tomada e ao computador, aguarde 2 minutos e prima o botão de energia uma única vez.",
+        "expectedResult": "Dissipa cargas estáticas acumuladas na placa-mãe que frequentemente impedem o arranque."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Verificar se o problema é apenas falta de imagem",
+        "whereToClick": "Observe se as luzes do teclado (Caps Lock) acendem ao premir a tecla.",
+        "whatToLookFor": "Luz no botão de energia ou ruído suave de ventoinha.",
+        "whatToSelect": "Num PC de secretária, confirme que o monitor está ligado à corrente e o cabo HDMI/DisplayPort/VGA está firme nas duas pontas.",
+        "nextAction": "Num portátil com luzes acesas mas ecrã preto, prima Win + Ctrl + Shift + B para reiniciar o controlador de vídeo.",
+        "expectedResult": "Confirma se o PC arranca normalmente e o problema estava apenas na saída de vídeo."
+      }
+    ],
+    "safetyWarnings": [
+      "Nunca utilize carregadores com cabos descarnados, cheiro a queimado ou fichas quentes em excesso.",
+      "Se o equipamento não der qualquer sinal após estes testes, procure assistência técnica qualificada em vez de abrir a fonte de alimentação."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Portáteis e computadores de secretária",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "HP Support — O computador não liga ou não arranca",
+        "url": "https://support.hp.com/"
+      },
+      {
+        "name": "Lenovo Support — Resolução de problemas de energia e arranque",
+        "url": "https://support.lenovo.com/"
+      }
+    ],
+    "keywords": ["não liga", "energia", "bateria", "carregador", "ecrã preto", "arranque"],
+    "relatedIds": ["computador-reinicia-sozinho", "ecra-azul", "telemovel-nao-carrega"],
+    "isFrequent": true
+  },
+  {
+    "id": "computador-reinicia-sozinho",
+    "slug": "computador-reinicia-sozinho",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O computador reinicia sozinho",
+    "shortDescription": "Como descobrir se os reinícios inesperados vêm de actualizações, aquecimento ou falhas de sistema.",
+    "description": "Quando o computador reinicia sem aviso durante a utilização, o problema pode estar ligado a actualizações automáticas do Windows, protecção térmica contra sobreaquecimento, falhas de memória ou cortes momentâneos de energia.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Reinício agendado após actualização automática do Windows.",
+      "Sobreaquecimento do processador que força o encerramento de protecção.",
+      "Controladores gráficos ou de sistema desactualizados ou com erro.",
+      "Instabilidade eléctrica na tomada ou cabo de alimentação solto."
+    ],
+    "symptoms": [
+      "O ecrã apaga-se subitamente e o logótipo do fabricante reaparece.",
+      "Surge uma mensagem a avisar que o Windows foi encerrado inesperadamente."
+    ],
+    "recommendedSolutions": [
+      "Verificar o horário activo no Windows Update para evitar reinícios inesperados.",
+      "Consultar o Monitor de Fiabilidade para identificar o motivo do encerramento.",
+      "Controlar a ventilação e limpar saídas de ar."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Configurar o horário activo do Windows Update",
+        "whereToClick": "Abra o menu Iniciar e clique em 'Definições' > 'Windows Update'.",
+        "whatToLookFor": "A opção 'Opções avançadas' e, dentro dela, 'Horário activo'.",
+        "whatToSelect": "Defina as horas em que costuma trabalhar no computador (por exemplo, 08:00 às 20:00).",
+        "nextAction": "Se houver actualizações pendentes à espera de reinício, guarde os trabalhos e clique em 'Reiniciar agora'.",
+        "expectedResult": "O Windows deixa de reiniciar automaticamente durante o seu horário de utilização."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Desactivar o reinício automático em falhas para ler eventuais erros",
+        "whereToClick": "Clique na pesquisa do Windows, escreva 'Ver definições avançadas do sistema' e abra.",
+        "whatToLookFor": "Na secção 'Arranque e Recuperação', clique no botão 'Definições...'.",
+        "whatToSelect": "Desmarque a caixa 'Reiniciar automaticamente' em 'Falha do sistema' e clique em 'OK'.",
+        "nextAction": "Da próxima vez que ocorrer uma falha crítica, o ecrã mostrará o código de erro em vez de reiniciar instantaneamente.",
+        "expectedResult": "Permite registar o código exato da falha para diagnóstico."
+      }
+    ],
+    "safetyWarnings": [
+      "Guarde os seus documentos com frequência enquanto diagnostica reinícios aleatórios.",
+      "Se o computador estiver muito quente ao toque antes de reiniciar, desligue-o e verifique a ventilação."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "10 a 15 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Resolver erros de reinício inesperado no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Dell Support — O computador reinicia sozinho",
+        "url": "https://www.dell.com/support/home/pt-pt"
+      }
+    ],
+    "keywords": ["reinicia", "reinício", "desliga sozinho", "kernel", "actualização"],
+    "relatedIds": ["ecra-azul", "computador-aquece-muito", "computador-nao-liga"]
+  },
+  {
+    "id": "ecra-azul",
+    "slug": "ecra-fica-azul",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O ecrã fica azul",
+    "shortDescription": "O que significa o ecrã azul de erro (BSOD) no Windows e os primeiros passos seguros para corrigir.",
+    "description": "O ecrã azul de erro crítico (conhecido como Blue Screen) aparece quando o Windows encontra uma falha grave que o impede de continuar com segurança — geralmente causada por um controlador defeituoso, actualização recente incompatível ou problema de memória/disco.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Controlador (driver) recente incompatível ou corrompido.",
+      "Actualização do Windows instalada de forma incompleta.",
+      "Dispositivo USB externo com defeito a provocar erro no sistema.",
+      "Falha física na memória RAM ou no disco SSD/HDD."
+    ],
+    "symptoms": [
+      "Ecrã totalmente azul com a mensagem 'O seu dispositivo teve um problema e tem de ser reiniciado'.",
+      "Apresentação de um código de paragem (Stop Code) na parte inferior do ecrã."
+    ],
+    "recommendedSolutions": [
+      "Desligar periféricos externos não essenciais e anotar o código de paragem.",
+      "Actualizar o Windows e os controladores oficiais.",
+      "Executar o Verificador de Ficheiros de Sistema (SFC) e testar a memória RAM."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Desligar acessórios USB externos e anotar o código",
+        "whereToClick": "Observe a parte inferior do ecrã azul antes de o computador reiniciar.",
+        "whatToLookFor": "O texto junto a 'Código de paragem' (por exemplo: CRITICAL_PROCESS_DIED ou MEMORY_MANAGEMENT).",
+        "whatToSelect": "Desligue impressoras, pens USB, discos externos e adaptadores secundários, deixando apenas rato e teclado.",
+        "nextAction": "Reinicie o computador e verifique se o sistema entra no ambiente de trabalho normalmente.",
+        "expectedResult": "Descarta conflitos causados por acessórios externos."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Verificar actualizações pendentes e reparar ficheiros do sistema",
+        "whereToClick": "Clique em Iniciar, escreva 'cmd', clique com o botão direito em 'Linha de Comandos' e seleccione 'Executar como administrador'.",
+        "whatToLookFor": "A janela preta de comandos com título 'Administrador'.",
+        "whatToSelect": "Escreva `sfc /scannow` e prima Enter.",
+        "nextAction": "Aguarde a conclusão até 100%, reinicie o PC e abra 'Definições' > 'Windows Update' para instalar actualizações pendentes.",
+        "expectedResult": "Repara ficheiros do sistema danificados e substitui controladores problemáticos."
+      }
+    ],
+    "safetyWarnings": [
+      "Se o ecrã azul começar logo após instalar um novo programa ou controlador, desinstale-o primeiro ou utilize o Modo de Segurança.",
+      "Faça cópia de segurança dos ficheiros importantes logo que conseguir aceder ao sistema."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "15 a 25 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Resolver erros de ecrã azul no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["ecrã azul", "bsod", "tela azul", "código de paragem", "erro crítico"],
+    "relatedIds": ["computador-reinicia-sozinho", "como-actualizar-controladores", "resolver-erros-actualizacao"],
+    "isFrequent": true
+  },
+  {
+    "id": "teclado-nao-funciona",
+    "slug": "teclado-nao-funciona",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O teclado não funciona",
+    "shortDescription": "Como testar se o bloqueio do teclado vem das Teclas de Filtro, ligação USB/Bluetooth ou controlador do Windows.",
+    "description": "Quando o teclado deixa de escrever, escreve apenas quando se mantém a tecla premida por vários segundos ou digita caracteres errados, a causa pode estar nas opções de acessibilidade do Windows, na pilha de um teclado sem fios ou no controlador.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Função 'Teclas de Filtro' activada acidentalmente ao segurar a tecla Shift.",
+      "Cabo USB solto ou pilhas gastas no teclado sem fios.",
+      "Controlador do teclado bloqueado após suspensão do Windows.",
+      "Tecla física presa ou sujidade acumulada."
+    ],
+    "symptoms": [
+      "Nenhuma letra aparece ao escrever.",
+      "É necessário manter cada tecla premida 1 segundo para funcionar.",
+      "As luzes Caps Lock ou Num Lock não acendem."
+    ],
+    "recommendedSolutions": [
+      "Desactivar as Teclas de Filtro nas definições de Acessibilidade.",
+      "Testar noutra porta USB ou trocar pilhas/reemparelhar Bluetooth.",
+      "Reinstalar o controlador do teclado no Gestor de Dispositivos."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Usar o Teclado no Ecrã e desactivar Teclas de Filtro",
+        "whereToClick": "Com o rato, clique em Iniciar > 'Definições' > 'Acessibilidade' > 'Teclado'.",
+        "whatToLookFor": "As opções 'Teclado no ecrã' e 'Teclas de filtro'.",
+        "whatToSelect": "Desactive o interruptor 'Teclas de filtro' e também 'Teclas presas'.",
+        "nextAction": "Se precisar de escrever imediatamente, active temporariamente o 'Teclado no ecrã' e teste num bloco de notas.",
+        "expectedResult": "O teclado volta a responder de imediato se o bloqueio vinha da acessibilidade."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Reinstalar o controlador do teclado",
+        "whereToClick": "Clique com o botão direito do rato no botão Iniciar e seleccione 'Gestor de Dispositivos'.",
+        "whatToLookFor": "A categoria 'Teclados' na lista.",
+        "whatToSelect": "Clique com o botão direito no dispositivo de teclado listado e seleccione 'Desinstalar dispositivo'.",
+        "nextAction": "Reinicie o computador usando o rato (Iniciar > Ligar/Desligar > Reiniciar). O Windows instalará novamente o controlador automaticamente.",
+        "expectedResult": "Corrige falhas de comunicação entre o sistema operativo e o teclado."
+      }
+    ],
+    "safetyWarnings": [
+      "Se derramou líquidos sobre o teclado de um portátil, desligue o aparelho imediatamente da tomada e não o volte a ligar até ser avaliado por um técnico."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "5 a 10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Resolução de problemas de teclado no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "HP Support — O teclado não funciona ou não responde",
+        "url": "https://support.hp.com/"
+      }
+    ],
+    "keywords": ["teclado", "teclas", "não escreve", "digitar", "teclas de filtro"],
+    "relatedIds": ["rato-nao-responde", "nao-reconhece-pen-usb"]
+  },
+  {
+    "id": "rato-nao-responde",
+    "slug": "rato-nao-responde",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O rato não responde",
+    "shortDescription": "Passos para resolver falhas no rato USB, rato sem fios ou painel tátil (touchpad) do portátil.",
+    "description": "Quando o cursor desaparece ou não se move no ecrã, o problema pode estar numa combinação acidental de teclas que desactivou o touchpad, em pilhas fracas, na porta USB ou no controlador do dispositivo apontador.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Touchpad do portátil desactivado através de tecla de função (Fn + F-key).",
+      "Pilhas gastas ou interruptor desligado na base do rato sem fios.",
+      "Receptor USB mal encaixado ou porta USB sem resposta.",
+      "Sensor óptico sujo ou superfície reflectora (como vidro)."
+    ],
+    "symptoms": [
+      "O cursor fica parado no ecrã mesmo ao mover o rato ou deslizar no touchpad.",
+      "Os cliques não seleccionam janelas nem botões."
+    ],
+    "recommendedSolutions": [
+      "Verificar o atalho de activação do touchpad ou definições no Windows.",
+      "Trocar as pilhas e testar noutra porta USB ou superfície opaca.",
+      "Navegar pelo teclado para reiniciar o controlador."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verificar se o touchpad está activado nas Definições",
+        "whereToClick": "Prima a tecla Windows, escreva 'Definições do painel tátil' usando o teclado e prima Enter.",
+        "whatToLookFor": "O interruptor principal 'Painel tátil' (ou Touchpad).",
+        "whatToSelect": "Use a tecla Tab e a barra de espaço para garantir que o interruptor está definido como 'Activado'.",
+        "nextAction": "Observe também as teclas de função (F1 a F12) no topo do teclado: alguns portáteis têm um ícone de touchpad riscado que se alterna com Fn + tecla.",
+        "expectedResult": "Reactiva o cursor integrado do portátil caso tenha sido desactivado sem querer."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Testar o rato externo noutra porta e verificar alimentação",
+        "whereToClick": "Inspeccione a parte inferior do rato USB ou sem fios.",
+        "whatToLookFor": "Botão ON/OFF na base, compartimento das pilhas e luz do sensor óptico.",
+        "whatToSelect": "Ligue o cabo ou o pequeno receptor USB directamente noutra porta do computador (evite extensões USB).",
+        "nextAction": "Coloque um tapete de rato ou folha de papel opaca por baixo caso esteja sobre vidro ou mesa brilhante.",
+        "expectedResult": "Restaura a leitura óptica e a ligação imediata ao computador."
+      }
+    ],
+    "safetyWarnings": [
+      "Nunca puxe o cabo do rato com força nem dobre a entrada USB, pois pode danificar a ficha da placa."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "5 a 10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas do painel tátil no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Lenovo Support — Resolução de problemas de rato e touchpad",
+        "url": "https://support.lenovo.com/"
+      }
+    ],
+    "keywords": ["rato", "mouse", "cursor", "touchpad", "painel tátil", "não mexe"],
+    "relatedIds": ["teclado-nao-funciona", "nao-reconhece-pen-usb"]
+  },
+  {
+    "id": "computador-aquece-muito",
+    "slug": "computador-aquece-muito",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O computador aquece muito",
+    "shortDescription": "Como reduzir o sobreaquecimento do portátil ou PC, proteger os componentes e evitar desligamentos térmicos.",
+    "description": "É normal o computador aquecer ligeiramente sob esforço, mas temperaturas excessivas fazem a ventoinha trabalhar ao máximo, reduzem a velocidade do processador e podem desligar o equipamento subitamente para evitar danos.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Utilização do portátil sobre camas, almofadas ou tapetes que bloqueiam a entrada de ar.",
+      "Acumulação de poeira nas grelhas de ventilação e ventoinhas.",
+      "Programas a consumir 100% do processador continuamente em segundo plano.",
+      "Temperatura ambiente elevada sem circulação de ar."
+    ],
+    "symptoms": [
+      "A base ou lateral do portátil fica muito quente ao toque.",
+      "Ruído contínuo e elevado da ventoinha mesmo sem programas pesados abertos.",
+      "Queda súbita de desempenho ou encerramento automático."
+    ],
+    "recommendedSolutions": [
+      "Utilizar o portátil sempre sobre superfícies rígidas e planas.",
+      "Identificar e fechar processos que sobrecarregam o processador.",
+      "Limpar as saídas de ar externas e actualizar a BIOS/controladores."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Garantir circulação livre de ar na base e laterais",
+        "whereToClick": "Observe o local onde o computador está apoiado.",
+        "whatToLookFor": "Grelhas de ventilação na base e nas laterais ou traseira do portátil.",
+        "whatToSelect": "Coloque o equipamento sobre uma mesa rígida e lisa, mantendo pelo menos 10 cm livres à volta das saídas de ar.",
+        "nextAction": "Se possível, utilize uma base refrigeradora ou eleve ligeiramente a parte traseira sem tapar as ranhuras.",
+        "expectedResult": "Reduz imediatamente a retenção de calor na carcaça."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Fechar processos que aquecem o processador e ajustar energia",
+        "whereToClick": "Prima Ctrl + Shift + Esc para abrir o Gestor de Tarefas.",
+        "whatToLookFor": "Aplicações no topo da coluna 'CPU' a consumir mais de 30% de forma constante.",
+        "whatToSelect": "Feche programas pesados que não esteja a utilizar e vá a 'Definições' > 'Sistema' > 'Energia e bateria' e escolha o modo 'Equilibrado'.",
+        "nextAction": "Com o computador desligado e frio, sopre suavemente com ar comprimido pelas grelhas externas para remover pó solto.",
+        "expectedResult": "Diminui o esforço térmico do processador e o ruído da ventoinha."
+      }
+    ],
+    "safetyWarnings": [
+      "Se o computador continuar a desligar-se por calor mesmo sem programas pesados abertos, pode precisar de limpeza interna e substituição da massa térmica por um técnico qualificado.",
+      "Nunca utilize secador de cabelo nem objectos metálicos nas aberturas de ventilação."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 a 15 minutos",
+    "appliesTo": "Portáteis e computadores de secretária",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "HP Support — Reduzir o calor no interior do portátil",
+        "url": "https://support.hp.com/"
+      },
+      {
+        "name": "Dell Support — Resolver problemas de sobreaquecimento e ventoinha ruidosa",
+        "url": "https://www.dell.com/support/home/pt-pt"
+      }
+    ],
+    "keywords": ["aquece", "quente", "sobreaquecimento", "temperatura", "ventoinha", "barulho"],
+    "relatedIds": ["computador-muito-lento", "computador-reinicia-sozinho"]
+  },
+  {
+    "id": "disco-cheio",
+    "slug": "disco-esta-cheio",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O disco está cheio",
+    "shortDescription": "Como libertar gigabytes de espaço de forma segura sem apagar ficheiros pessoais importantes.",
+    "description": "Quando a unidade principal (normalmente o disco C:) fica sem espaço livre, o computador fica lento, não consegue guardar novos documentos e falha ao instalar actualizações do sistema.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Acumulação de ficheiros temporários, cache e instalações antigas do Windows.",
+      "Pasta Transferências (Downloads) e Reciclagem cheias de instaladores e vídeos grandes.",
+      "Aplicações ou jogos volumosos que já não utiliza.",
+      "Cópias locais sincronizadas da nuvem a ocupar espaço físico."
+    ],
+    "symptoms": [
+      "A barra do Disco Local (C:) aparece a vermelho no Explorador de Ficheiros.",
+      "Surgem avisos de 'Pouco espaço em disco' ao guardar ficheiros ou actualizar."
+    ],
+    "recommendedSolutions": [
+      "Limpar ficheiros temporários e esvaziar a Reciclagem nas Definições de Armazenamento.",
+      "Rever a pasta Transferências e desinstalar programas grandes não utilizados.",
+      "Activar o Sensor de Armazenamento."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Analisar o que ocupa espaço no Armazenamento do Windows",
+        "whereToClick": "Abra o menu Iniciar e clique em 'Definições' > 'Sistema' > 'Armazenamento'.",
+        "whatToLookFor": "A lista discriminada: 'Aplicações instaladas', 'Ficheiros temporários' e 'Outros'.",
+        "whatToSelect": "Clique em 'Ficheiros temporários'.",
+        "nextAction": "Marque 'Ficheiros temporários da Internet', 'Cache de sombreador DirectX', 'Limpeza do Windows Update' e 'Reciclagem' (apenas se já confirmou que nada lá dentro é necessário) e clique em 'Remover ficheiros'.",
+        "expectedResult": "Recupera facilmente vários gigabytes sem afectar os seus documentos."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Remover instaladores antigos em Transferências e programas inúteis",
+        "whereToClick": "Abra o Explorador de Ficheiros (ícone da pasta) e clique em 'Transferências' no painel esquerdo.",
+        "whatToLookFor": "Ficheiros antigos `.exe`, `.iso`, `.zip` ou vídeos duplicados que já não precisa.",
+        "whatToSelect": "Ordene por 'Tamanho' (clique no cabeçalho da coluna Tamanho) para ver os maiores primeiro e apague apenas o que reconhecer como dispensável.",
+        "nextAction": "Depois volte a 'Definições' > 'Aplicações' > 'Aplicações instaladas', ordene por tamanho e desinstale jogos ou programas que não utiliza.",
+        "expectedResult": "Mantém pelo menos 15% a 20% da capacidade total do disco livre para o bom funcionamento do sistema."
+      }
+    ],
+    "safetyWarnings": [
+      "PERDA DE DADOS: Nunca apague pastas directamente dentro de `C:\\Windows` ou `C:\\Program Files` manualmente.",
+      "Reveja sempre a pasta 'Transferências' e a 'Reciclagem' antes de eliminar definitivamente, pois muitas pessoas guardam documentos importantes nessas pastas."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 a 20 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Libertar espaço em unidade no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["disco cheio", "armazenamento", "espaço", "c:", "memória cheia", "temporários"],
+    "relatedIds": ["recuperar-espaco-sistema", "computador-muito-lento", "como-desinstalar-programa"],
+    "isFrequent": true
+  },
+  {
+    "id": "nao-consigo-instalar-programas",
+    "slug": "nao-consigo-instalar-programas",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "Não consigo instalar programas",
+    "shortDescription": "Como resolver bloqueios do Windows Modo S, falta de permissões de administrador ou instaladores corrompidos.",
+    "description": "Quando o Windows impede a instalação de um programa descarregado da Internet, o bloqueio costuma dever-se a uma conta sem privilégios de administrador, ao Windows em Modo S (que só aceita aplicações da Microsoft Store), a pouco espaço no disco ou a um ficheiro incompleto.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "O computador utiliza uma conta padrão sem permissões de administrador.",
+      "O Windows está no 'Modo S', permitindo apenas aplicações da Microsoft Store.",
+      "O ficheiro de instalação ficou incompleto durante a transferência.",
+      "Espaço insuficiente no disco C: ou bloqueio pelo antivírus."
+    ],
+    "symptoms": [
+      "Surge o aviso 'Por segurança e desempenho, este modo do Windows apenas executa aplicações verificadas da Store'.",
+      "O instalador pede palavra-passe de administrador ou fecha com erro."
+    ],
+    "recommendedSolutions": [
+      "Verificar o tipo de conta e executar o instalador como administrador.",
+      "Confirmar se o sistema está em Modo S e se existem requisitos de sistema.",
+      "Descarregar novamente o instalador apenas do site oficial."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verificar se a conta tem privilégios de Administrador",
+        "whereToClick": "Abra 'Definições' > 'Contas' > 'As suas informações'.",
+        "whatToLookFor": "A indicação 'Administrador' por baixo do seu nome.",
+        "whatToSelect": "Se aparecer 'Conta padrão', terá de iniciar sessão numa conta de administrador para instalar software.",
+        "nextAction": "Se for administrador, clique com o botão direito no ficheiro de instalação e escolha 'Executar como administrador'.",
+        "expectedResult": "Concede as permissões necessárias para gravar ficheiros do programa."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Confirmar edição do Windows e espaço livre",
+        "whereToClick": "Abra 'Definições' > 'Sistema' > 'Acerca de'.",
+        "whatToLookFor": "Na secção 'Especificações do Windows', verifique se a edição indica 'no modo S'.",
+        "whatToSelect": "Se necessitar obrigatoriamente de instalar programas fora da Microsoft Store, aceda à ligação oficial para sair do Modo S na Microsoft Store (operação gratuita e definitiva).",
+        "nextAction": "Verifique também no Explorador de Ficheiros se tem pelo menos 2 GB livres no disco C: e descarregue o instalador novamente do site oficial do fabricante.",
+        "expectedResult": "Desbloqueia a instalação normal de software oficial no computador."
+      }
+    ],
+    "safetyWarnings": [
+      "Sair do Modo S do Windows é uma acção definitiva (não é possível regressar ao Modo S sem repor o sistema).",
+      "Descarregue programas apenas de sites oficiais ou da Microsoft Store para evitar vírus."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Sair do modo S no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Microsoft Support — Corrigir problemas que impedem a instalação ou remoção de programas",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["instalar", "programa", "modo s", "administrador", "erro instalação"],
+    "relatedIds": ["como-instalar-com-seguranca", "disco-cheio", "programa-nao-abre"]
+  },
+  {
+    "id": "nao-reconhece-pen-usb",
+    "slug": "computador-nao-reconhece-pen-usb",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O computador não reconhece uma pen USB",
+    "shortDescription": "Como testar portas USB, atribuir letra de unidade na Gestão de Discos e actualizar controladores USB.",
+    "description": "Quando liga uma pen USB ou disco externo e nada aparece no Explorador de Ficheiros, o dispositivo pode estar numa porta com mau contacto, sem letra de unidade atribuída pelo Windows ou com um controlador USB bloqueado.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Porta USB suja, frouxa ou hub USB sem alimentação suficiente.",
+      "A pen aparece na Gestão de Discos mas sem letra atribuída (ex.: E: ou F:).",
+      "Controlador USB suspenso ou com erro no Gestor de Dispositivos.",
+      "Avaria física na própria pen USB."
+    ],
+    "symptoms": [
+      "A pen não surge em 'Este PC' no Explorador de Ficheiros.",
+      "Aparece o aviso 'Dispositivo USB não reconhecido'."
+    ],
+    "recommendedSolutions": [
+      "Testar a pen noutra porta USB directa do computador e noutro dispositivo.",
+      "Verificar se falta atribuir uma letra de unidade na Gestão de Discos.",
+      "Actualizar ou reiniciar os controladores USB no Gestor de Dispositivos."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Testar noutra porta USB directa",
+        "whereToClick": "Retire a pen USB de extensões, adaptadores ou portas frontais.",
+        "whatToLookFor": "Uma porta USB ligada directamente à placa principal (na traseira de PCs fixos ou directamente na lateral do portátil).",
+        "whatToSelect": "Insira a pen firmemente e aguarde 10 segundos para ouvir o som de detecção.",
+        "nextAction": "Se continuar sem aparecer, teste a mesma pen num segundo computador para confirmar se a pen não está avariada.",
+        "expectedResult": "Confirma rapidamente se a falha é da porta USB ou da própria pen."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Atribuir letra de unidade na Gestão de Discos (sem formatar)",
+        "whereToClick": "Clique com o botão direito no botão Iniciar e seleccione 'Gestão de Discos'.",
+        "whatToLookFor": "Um dispositivo amovível com o tamanho correspondente à sua pen que esteja marcado como 'Em linha' mas sem letra (ex.: sem 'E:').",
+        "whatToSelect": "Clique com o botão direito sobre a barra desse volume e seleccione 'Alterar letra de unidade e caminhos...'.",
+        "nextAction": "Clique em 'Adicionar...', escolha uma letra livre (por exemplo `G:`) e clique em 'OK'.",
+        "expectedResult": "A pen USB passa a aparecer imediatamente no Explorador de Ficheiros com todos os seus ficheiros intactos."
+      }
+    ],
+    "safetyWarnings": [
+      "PERDA DE DADOS: Se o Windows apresentar uma mensagem a perguntar se deseja 'Formatar o disco antes de poder utilizá-lo', clique em CANCELAR se tiver ficheiros importantes na pen, pois formatar apaga tudo."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "10 a 15 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas de USB no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["pen usb", "usb", "pendrive", "disco externo", "não reconhece"],
+    "relatedIds": ["teclado-nao-funciona", "rato-nao-responde", "como-criar-copia-seguranca"]
+  },
+  {
+    "id": "som-nao-funciona",
+    "slug": "som-computador-nao-funciona",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O som do computador não funciona",
+    "shortDescription": "Como corrigir dispositivo de saída errado, som silenciado, serviço de áudio parado ou controlador desactualizado.",
+    "description": "A ausência de som no computador acontece frequentemente porque o Windows mudou a saída de áudio para um monitor HDMI ou auscultadores Bluetooth desligados, ou porque o controlador de som deixou de responder após uma actualização.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Dispositivo de saída errado seleccionado (ex.: áudio enviado para ecrã sem altifalantes).",
+      "Volume silenciado no teclado, na barra de tarefas ou no misturador da aplicação.",
+      "Controlador de áudio desactivado ou corrompido.",
+      "Serviço Áudio do Windows parado."
+    ],
+    "symptoms": [
+      "Ícone de altifalante com um 'x' vermelho na barra de tarefas.",
+      "Os vídeos reproduzem normalmente mas não sai som pelos altifalantes."
+    ],
+    "recommendedSolutions": [
+      "Seleccionar o dispositivo de saída correcto junto ao ícone do altifalante.",
+      "Executar a resolução de problemas de áudio do Windows.",
+      "Actualizar ou reiniciar o controlador de som no Gestor de Dispositivos."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Confirmar o dispositivo de saída de som e o volume",
+        "whereToClick": "Clique no ícone do altifalante no canto inferior direito da barra de tarefas (junto ao relógio).",
+        "whatToLookFor": "A seta ao lado da barra de volume (para escolher a saída de som).",
+        "whatToSelect": "Clique nessa seta e seleccione os altifalantes correctos (ex.: 'Altifalantes (Realtek Audio)') em vez de um monitor ou dispositivo Bluetooth ausente.",
+        "nextAction": "Certifique-se de que a barra de volume está acima de 40% e não tem o ícone silenciado.",
+        "expectedResult": "O áudio passa a sair imediatamente pelo dispositivo correcto."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Executar a resolução automática e rever o controlador",
+        "whereToClick": "Clique com o botão direito no ícone do altifalante na barra de tarefas e seleccione 'Resolver problemas de som'.",
+        "whatToLookFor": "As instruções apresentadas pelo assistente do Windows.",
+        "whatToSelect": "Siga o assistente automático para testar o dispositivo seleccionado.",
+        "nextAction": "Se persistir, abra o 'Gestor de Dispositivos' > expanda 'Controladores de som, vídeo e jogos', clique com o botão direito na placa de som (ex.: Realtek) > 'Actualizar controlador' > 'Procurar controladores automaticamente'.",
+        "expectedResult": "Repara serviços de áudio parados e actualiza controladores incompatíveis."
+      }
+    ],
+    "safetyWarnings": [
+      "Baixe o volume para um nível moderado antes de testar com auscultadores para proteger a audição caso o som volte subitamente alto."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "5 a 10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas de som ou áudio no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["som", "áudio", "altifalante", "sem som", "auscultadores", "microfone"],
+    "relatedIds": ["como-actualizar-controladores", "ecra-azul"]
+  },
+  {
+    "id": "computador-nao-reconhece-wifi",
+    "slug": "computador-nao-reconhece-wifi",
+    "categoryId": "computadores",
+    "categoryName": "Computadores (PC)",
+    "title": "O computador não reconhece o Wi-Fi",
+    "shortDescription": "O que fazer quando o ícone de Wi-Fi desaparece do Windows ou o adaptador sem fios não aparece.",
+    "description": "Quando a opção Wi-Fi desaparece completamente do computador e apenas aparece a ligação por cabo (Ethernet) ou modo de avião, significa que o adaptador sem fios está desactivado por tecla física, em modo de poupança de energia ou com falha no controlador.",
+    "illustrationKey": "computadores",
+    "causes": [
+      "Modo de Avião activado ou interruptor físico/tecla Fn de Wi-Fi desligada.",
+      "Adaptador de rede Wi-Fi desactivado no Gestor de Dispositivos.",
+      "Controlador da placa Wi-Fi desactualizado ou com erro após suspensão.",
+      "Computador de secretária sem placa Wi-Fi interna instalada."
+    ],
+    "symptoms": [
+      "Não existe o botão 'Wi-Fi' nas definições rápidas junto ao relógio.",
+      "Aparece um ícone de globo cortado ou símbolo de avião."
+    ],
+    "recommendedSolutions": [
+      "Desactivar o Modo de Avião e confirmar a tecla de Wi-Fi no teclado.",
+      "Activar ou reiniciar o adaptador Wi-Fi no Gestor de Dispositivos.",
+      "Executar uma reposição de rede nas Definições do Windows."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verificar o Modo de Avião e a tecla física de rede sem fios",
+        "whereToClick": "Clique na área da rede/som/bateria no canto inferior direito da barra de tarefas.",
+        "whatToLookFor": "O bloco 'Modo de avião' e a tecla com ícone de antena/avião no topo do teclado.",
+        "whatToSelect": "Garanta que o 'Modo de avião' está desligado (cinzento) e, se o seu portátil tiver uma tecla com ícone de Wi-Fi, prima-a (ou Fn + tecla).",
+        "nextAction": "Aceda a 'Definições' > 'Rede e Internet' para confirmar se o interruptor 'Wi-Fi' já aparece.",
+        "expectedResult": "Reabilita o rádio sem fios do portátil."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Verificar o adaptador no Gestor de Dispositivos",
+        "whereToClick": "Clique com o botão direito no botão Iniciar e seleccione 'Gestor de Dispositivos'.",
+        "whatToLookFor": "A secção 'Placas de rede'. Procure um nome com 'Wireless', 'Wi-Fi' ou '802.11'.",
+        "whatToSelect": "Se tiver uma seta para baixo, clique com o botão direito e seleccione 'Activar dispositivo'. Se tiver um triângulo amarelo, escolha 'Desinstalar dispositivo' (NÃO marque apagar o software do controlador) e reinicie o PC.",
+        "nextAction": "Se ainda assim não voltar, vá a 'Definições' > 'Rede e Internet' > 'Definições avançadas de rede' > 'Reposição de rede' > 'Repor agora'.",
+        "expectedResult": "O Windows reinstala os adaptadores de rede de fábrica ao reiniciar."
+      }
+    ],
+    "safetyWarnings": [
+      "Ao usar 'Reposição de rede', terá de voltar a introduzir a palavra-passe do Wi-Fi após o reinício.",
+      "No Gestor de Dispositivos, nunca marque a caixa 'Tentar remover o controlador deste dispositivo' se não tiver ligação por cabo ou outro PC para descarregar o controlador novamente."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "10 a 15 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas de ligação Wi-Fi no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Lenovo Support — O ícone Wi-Fi desapareceu no Windows",
+        "url": "https://support.lenovo.com/"
+      }
+    ],
+    "keywords": ["wifi desapareceu", "sem wifi", "placa rede", "modo avião", "adaptador"],
+    "relatedIds": ["wifi-nao-funciona", "computador-nao-encontra-wifi", "como-actualizar-controladores"],
+    "isFrequent": true
+  },
+  {
+    "id": "wifi-nao-funciona",
+    "slug": "wifi-nao-funciona",
+    "categoryId": "redes-internet",
+    "categoryName": "Redes e Internet",
+    "title": "O Wi-Fi não funciona",
+    "shortDescription": "Passos práticos quando o computador ou outros equipamentos não conseguem ligar ao Wi-Fi ou ficam 'Sem Internet'.",
+    "description": "Quando o Wi-Fi não liga ou apresenta a mensagem 'Ligado, sem Internet', o problema pode estar numa falha temporária do router, numa palavra-passe alterada ou em configurações de rede guardadas no dispositivo.",
+    "illustrationKey": "redes-internet",
+    "causes": [
+      "Router bloqueado ou a necessitar de reinício.",
+      "Palavra-passe do Wi-Fi alterada ou perfil de rede antigo em conflito.",
+      "Falha temporária do fornecedor de serviços de Internet (ISP).",
+      "Modo de avião ou VPN a bloquear o tráfego."
+    ],
+    "symptoms": [
+      "Aparece 'Sem acesso à Internet' junto ao nome da rede.",
+      "Nenhum dispositivo da casa consegue navegar pelo Wi-Fi."
+    ],
+    "recommendedSolutions": [
+      "Reiniciar o router e o modem aguardando 30 segundos desligados.",
+      "Esquecer a rede Wi-Fi e ligar novamente com a palavra-passe correcta.",
+      "Testar outro dispositivo na mesma rede para isolar a origem."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Reiniciar o router de forma correcta",
+        "whereToClick": "Dirija-se ao router da sua casa ou escritório.",
+        "whatToLookFor": "As luzes indicadoras na frente do router (Power, Wi-Fi, Internet/WAN) e o cabo de alimentação.",
+        "whatToSelect": "Desligue o cabo de energia da tomada (ou prima o botão de ligar/desligar) e aguarde 30 segundos completos.",
+        "nextAction": "Ligue novamente e aguarde 2 a 3 minutos até todas as luzes estabilizarem.",
+        "expectedResult": "Limpa a memória temporária do router e restabelece uma nova ligação com o operador."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Esquecer a rede e voltar a ligar no Windows",
+        "whereToClick": "Abra 'Definições' > 'Rede e Internet' > 'Wi-Fi' > 'Gerir redes conhecidas'.",
+        "whatToLookFor": "O nome da sua rede Wi-Fi na lista.",
+        "whatToSelect": "Clique em 'Esquecer' ao lado do nome da rede.",
+        "nextAction": "Volte ao ícone do Wi-Fi na barra de tarefas, seleccione novamente a rede, introduza a palavra-passe exacta e ligue.",
+        "expectedResult": "Remove perfis de ligação corrompidos e renova a chave de segurança."
+      }
+    ],
+    "safetyWarnings": [
+      "Não prima o pequeno orifício 'Reset' atrás do router com um alfinete, pois isso apaga o nome da rede e as definições do operador."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "5 a 10 minutos",
+    "appliesTo": "Windows 10/11 e Routers domésticos",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas de ligação Wi-Fi no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["wifi", "sem internet", "não liga", "router", "rede sem fios"],
+    "relatedIds": ["internet-muito-lenta", "ligacao-cai-constantemente", "internet-ligada-nao-abre-paginas"],
+    "isFrequent": true
+  },
+  {
+    "id": "internet-muito-lenta",
+    "slug": "internet-muito-lenta",
+    "categoryId": "redes-internet",
+    "categoryName": "Redes e Internet",
+    "title": "A Internet está muito lenta",
+    "shortDescription": "Como identificar interferências de sinal, downloads em segundo plano e outros factores que tornam a navegação lenta.",
+    "description": "Uma ligação à Internet lenta faz os vídeos pararem constantemente para carregar e as páginas demorarem a abrir. Muitas vezes, a velocidade contratada está a ser consumida por actualizações em segundo plano, distância ao router ou interferência na banda de 2,4 GHz.",
+    "illustrationKey": "redes-internet",
+    "causes": [
+      "Actualizações do sistema, jogos ou cópias na nuvem a transferir ficheiros em segundo plano.",
+      "Distância elevada ou várias paredes entre o dispositivo e o router.",
+      "Muitos equipamentos ligados simultaneamente a consumir largura de banda.",
+      "Utilização da banda Wi-Fi 2,4 GHz congestionada em vez de 5 GHz ou cabo Ethernet."
+    ],
+    "symptoms": [
+      "Vídeos travam com frequência ou reproduzem em baixa qualidade.",
+      "Páginas demoram muitos segundos a carregar."
+    ],
+    "recommendedSolutions": [
+      "Verificar processos que consomem rede no Gestor de Tarefas.",
+      "Aproximar-se do router, mudar para a rede 5 GHz ou testar por cabo de rede.",
+      "Reiniciar o router e desligar VPNs desnecessárias."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verificar se algum programa está a consumir a rede",
+        "whereToClick": "Prima Ctrl + Shift + Esc para abrir o Gestor de Tarefas.",
+        "whatToLookFor": "A coluna 'Rede' no separador 'Processos'.",
+        "whatToSelect": "Clique no cabeçalho 'Rede' para ordenar quem está a usar mais Mbps no momento.",
+        "nextAction": "Pause transferências pesadas (como sincronização automática ou plataformas de jogos) que não precise de concluir agora.",
+        "expectedResult": "Devolve imediatamente velocidade livre ao navegador e videochamadas."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Melhorar o sinal e testar ligação directa",
+        "whereToClick": "Clique no ícone do Wi-Fi na barra de tarefas e observe quantas barras de sinal tem.",
+        "whatToLookFor": "Redes com indicação '_5G' ou '5 GHz' se estiver próximo do router.",
+        "whatToSelect": "Posicione o router num local alto e aberto (não dentro de armários nem atrás da TV) e ligue à banda 5 GHz se estiver na mesma divisão.",
+        "nextAction": "Se possível, ligue um cabo de rede Ethernet directamente ao router para confirmar se a lentidão é apenas do Wi-Fi.",
+        "expectedResult": "Reduz interferências e aumenta a estabilidade da velocidade."
+      }
+    ],
+    "safetyWarnings": [
+      "Desconfie de aplicações gratuitas que prometem 'acelerar a Internet num clique'; nenhuma aplicação aumenta a velocidade acima do plano contratado com o operador."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Windows 10/11 e redes Wi-Fi",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Melhorar o desempenho da rede sem fios",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Google Help — Corrigir uma ligação à Internet lenta",
+        "url": "https://support.google.com/"
+      }
+    ],
+    "keywords": ["internet lenta", "velocidade", "mbps", "lag", "demora carregar"],
+    "relatedIds": ["wifi-nao-funciona", "ligacao-cai-constantemente", "internet-ligada-nao-abre-paginas"]
+  },
+  {
+    "id": "computador-nao-encontra-wifi",
+    "slug": "computador-nao-encontra-redes-wifi",
+    "categoryId": "redes-internet",
+    "categoryName": "Redes e Internet",
+    "title": "O computador não encontra redes Wi-Fi",
+    "shortDescription": "O que verificar quando a lista de redes Wi-Fi disponíveis aparece totalmente vazia.",
+    "description": "Quando clica no ícone de rede mas não aparece nenhuma rede sem fios na lista — nem a sua nem as dos vizinhos — o adaptador sem fios do computador pode estar desligado, o serviço de configuração automática WLAN parado ou a banda de frequência incompatível.",
+    "illustrationKey": "redes-internet",
+    "causes": [
+      "Serviço 'Configuração Automática de WLAN' parado no Windows.",
+      "Adaptador Wi-Fi desactivado nas ligações de rede.",
+      "Router a emitir apenas em 5 GHz e placa Wi-Fi antiga só compatível com 2,4 GHz."
+    ],
+    "symptoms": [
+      "A lista de redes Wi-Fi está em branco ou mostra 'Não foram encontradas redes Wi-Fi'."
+    ],
+    "recommendedSolutions": [
+      "Executar a resolução de problemas de rede do Windows.",
+      "Confirmar se o adaptador Wi-Fi está activo em Ligações de Rede.",
+      "Verificar se o serviço Configuração Automática de WLAN está em execução."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Confirmar se o adaptador Wi-Fi está activado",
+        "whereToClick": "Prima Win + R, escreva `ncpa.cpl` e prima Enter.",
+        "whatToLookFor": "Um ícone chamado 'Wi-Fi' na janela Ligações de Rede.",
+        "whatToSelect": "Se estiver a cinzento (Desactivado), clique com o botão direito sobre ele e seleccione 'Activar'.",
+        "nextAction": "Aguarde 5 segundos e volte a abrir a lista de redes na barra de tarefas.",
+        "expectedResult": "As redes sem fios próximas voltam a aparecer na lista."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Verificar o serviço Configuração Automática de WLAN",
+        "whereToClick": "Prima Win + R, escreva `services.msc` e prima Enter.",
+        "whatToLookFor": "Na lista alfabética, procure 'Configuração Automática de WLAN' (WLAN AutoConfig).",
+        "whatToSelect": "Clique duas vezes, defina 'Tipo de arranque' como 'Automático' e clique em 'Iniciar' se o estado estiver parado.",
+        "nextAction": "Clique em 'OK' e verifique a lista de redes Wi-Fi.",
+        "expectedResult": "Reactiva o gestor nativo do Windows responsável por procurar redes sem fios."
+      }
+    ],
+    "safetyWarnings": [
+      "Não altere outros serviços no `services.msc` cujo funcionamento desconheça."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas de ligação Wi-Fi no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["não encontra redes", "lista vazia", "wlan", "adaptador", "wifi"],
+    "relatedIds": ["computador-nao-reconhece-wifi", "wifi-nao-funciona"]
+  },
+  {
+    "id": "ligacao-cai-constantemente",
+    "slug": "ligacao-internet-cai-constantemente",
+    "categoryId": "redes-internet",
+    "categoryName": "Redes e Internet",
+    "title": "A ligação à Internet cai constantemente",
+    "shortDescription": "Como impedir que o Windows desligue a placa Wi-Fi para poupar energia e estabilizar quedas frequentes.",
+    "description": "Quando a ligação Wi-Fi ou por cabo funciona bem durante alguns minutos mas depois desconecta sozinha repetidamente, a causa pode estar na gestão de energia do adaptador de rede, em interferências de sinal ou em falha na linha do router.",
+    "illustrationKey": "redes-internet",
+    "causes": [
+      "Poupança de energia agressiva no adaptador de rede do portátil.",
+      "Sinal Wi-Fi fraco ou interferência no canal usado pelo router.",
+      "Cabo de rede com ficha partida ou mau contacto.",
+      "Controlador de rede desactualizado."
+    ],
+    "symptoms": [
+      "O computador desliga da rede Wi-Fi e volta a ligar passado alguns segundos.",
+      "Videochamadas interrompem repetidamente."
+    ],
+    "recommendedSolutions": [
+      "Desactivar a opção de o computador desligar o adaptador para poupar energia.",
+      "Actualizar o controlador da placa de rede.",
+      "Testar se a queda ocorre noutros dispositivos (telemóvel) ao mesmo tempo."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Impedir que o Windows desligue o Wi-Fi para poupar energia",
+        "whereToClick": "Clique com o botão direito no botão Iniciar e abra 'Gestor de Dispositivos'.",
+        "whatToLookFor": "Em 'Placas de rede', o seu adaptador Wi-Fi.",
+        "whatToSelect": "Clique com o botão direito no adaptador Wi-Fi > 'Propriedades' > separador 'Gestão de Energia' (quando disponível no modelo).",
+        "nextAction": "Desmarque a opção 'O computador pode desligar este dispositivo para poupar energia' e clique em 'OK'.",
+        "expectedResult": "Evita cortes de ligação em momentos de menor tráfego ou em bateria."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Isolar se a queda vem do computador ou do router",
+        "whereToClick": "Observe outro dispositivo ligado ao mesmo Wi-Fi (como o telemóvel) no momento da falha.",
+        "whatToLookFor": "Se o telemóvel também perde ligação ou se as luzes do router mudam de cor para vermelho/laranja.",
+        "whatToSelect": "Se todos os aparelhos caírem ao mesmo tempo, reinicie o router e contacte o seu operador de Internet.",
+        "nextAction": "Se só o computador cair, actualize o controlador Wi-Fi via site do fabricante ou Windows Update.",
+        "expectedResult": "Identifica com precisão se o defeito é local ou da linha do operador."
+      }
+    ],
+    "safetyWarnings": [
+      "Verifique se os cabos de fibra óptica ligados ao router não estão dobrados em ângulo apertado."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "10 a 15 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas de ligação de rede no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Dell Support — Quedas intermitentes de ligação Wi-Fi",
+        "url": "https://www.dell.com/support/home/pt-pt"
+      }
+    ],
+    "keywords": ["cai", "desconecta", "instável", "quedas", "intermitente", "wifi"],
+    "relatedIds": ["wifi-nao-funciona", "internet-muito-lenta"]
+  },
+  {
+    "id": "nao-consigo-ligar-router",
+    "slug": "nao-consigo-ligar-ao-router",
+    "categoryId": "redes-internet",
+    "categoryName": "Redes e Internet",
+    "title": "Não consigo ligar ao router",
+    "shortDescription": "Como descobrir o endereço correcto do router (Gateway) e resolver erros de palavra-passe ou acesso à página.",
+    "description": "Seja para ligar um equipamento à rede Wi-Fi do router ou para abrir a página de configuração no navegador, falhas de acesso acontecem frequentemente devido a endereço IP incorrecto, letras maiúsculas na palavra-passe ou conflito de IP.",
+    "illustrationKey": "redes-internet",
+    "causes": [
+      "Erro na palavra-passe (distinção entre maiúsculas, minúsculas e caracteres especiais).",
+      "Endereço de administração do router digitado incorrectamente (nem sempre é 192.168.1.1).",
+      "O dispositivo está ligado a dados móveis ou a outra rede diferente do router.",
+      "Router com bloqueio temporário de novas sessões."
+    ],
+    "symptoms": [
+      "Mensagem 'Não é possível ligar a esta rede' ao introduzir a palavra-passe.",
+      "A página do router no navegador dá erro 'Este site não pode ser alcançado'."
+    ],
+    "recommendedSolutions": [
+      "Confirmar o endereço de Gateway predefinido através do comando `ipconfig`.",
+      "Verificar a etiqueta oficial na parte inferior do router.",
+      "Ligar por cabo de rede para aceder ao painel se o Wi-Fi estiver bloqueado."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Descobrir o endereço IP real do router",
+        "whereToClick": "Clique em Iniciar, escreva `cmd` e abra a Linha de Comandos.",
+        "whatToLookFor": "A janela preta de comandos.",
+        "whatToSelect": "Escreva `ipconfig` e prima Enter. Procure a linha 'Gateway Predefinido' (Default Gateway) na secção do seu adaptador Wi-Fi ou Ethernet.",
+        "nextAction": "Anote o número apresentado (normalmente `192.168.1.1`, `192.168.0.1` ou `192.168.1.254`) e digite exactamente `http://` seguido desse número no navegador.",
+        "expectedResult": "Abre a página oficial de entrada do seu router."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Confirmar credenciais na etiqueta do equipamento",
+        "whereToClick": "Vire o router cuidadosamente para ler a etiqueta na base ou na parte traseira.",
+        "whatToLookFor": "Os campos 'Wi-Fi Key / Password' (para ligar à rede) e 'Admin Password' (para configurar o painel).",
+        "whatToSelect": "Introduza os caracteres exactamente como aparecem, respeitando maiúsculas e zeros vs letra O.",
+        "nextAction": "Se estiver no computador, desligue qualquer VPN activa antes de tentar abrir o endereço local do router.",
+        "expectedResult": "Consegue autenticar no Wi-Fi ou no painel do router sem erros."
+      }
+    ],
+    "safetyWarnings": [
+      "Não altere definições de WAN, VLAN ou DHCP no painel do router sem anotar os valores originais, pois pode perder o acesso à Internet."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Routers domésticos e Windows 10/11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Localizar o endereço IP do router no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["router", "gateway", "192.168", "palavra-passe", "painel"],
+    "relatedIds": ["wifi-nao-funciona", "internet-ligada-nao-abre-paginas"]
+  },
+  {
+    "id": "internet-ligada-nao-abre-paginas",
+    "slug": "internet-ligada-nao-abre-paginas",
+    "categoryId": "redes-internet",
+    "categoryName": "Redes e Internet",
+    "title": "A Internet está ligada, mas não abre páginas",
+    "shortDescription": "Como limpar a cache DNS, verificar definições de proxy e corrigir a data/hora do sistema.",
+    "description": "Quando o ícone indica que o Wi-Fi ou cabo está ligado mas o navegador não consegue carregar nenhum site, a causa mais habitual é uma falha de resolução DNS, uma configuração de proxy deixada por uma VPN ou data e hora erradas no relógio do computador.",
+    "illustrationKey": "redes-internet",
+    "causes": [
+      "Cache de DNS desactualizada ou servidor DNS do operador temporariamente indisponível.",
+      "Proxy activo após desinstalar uma VPN ou extensão.",
+      "Data e hora do computador muito erradas, bloqueando certificados HTTPS dos sites."
+    ],
+    "symptoms": [
+      "O navegador mostra 'DNS_PROBE_FINISHED_NO_INTERNET' ou 'A ligação não é privada'.",
+      "Outros aplicativos também falham ao carregar conteúdos online."
+    ],
+    "recommendedSolutions": [
+      "Limpar a cache DNS e renovar o endereço IP.",
+      "Desactivar proxies manuais nas definições do Windows.",
+      "Sincronizar a data e hora automáticas."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Confirmar data, hora e definições de Proxy",
+        "whereToClick": "Abra 'Definições' > 'Hora e idioma' > 'Data e hora'.",
+        "whatToLookFor": "Os interruptores 'Definir hora automaticamente' e verificar se o ano/dia mostrados no relógio estão correctos.",
+        "whatToSelect": "Active a hora automática e clique em 'Sincronizar agora'.",
+        "nextAction": "De seguida vá a 'Definições' > 'Rede e Internet' > 'Proxy' e garanta que 'Utilizar um servidor proxy' está DESACTIVADO.",
+        "expectedResult": "Remove bloqueios de certificados de segurança e redireccionamentos de proxy."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Limpar cache DNS e renovar a ligação",
+        "whereToClick": "Clique em Iniciar, escreva `cmd`, clique com o botão direito em 'Linha de Comandos' e seleccione 'Executar como administrador'.",
+        "whatToLookFor": "A linha de comandos pronta.",
+        "whatToSelect": "Escreva `ipconfig /flushdns` e prima Enter. Depois escreva `netsh winsock reset` e prima Enter.",
+        "nextAction": "Reinicie o computador e abra novamente o navegador para testar um site.",
+        "expectedResult": "Restaura a tradução de endereços web e reabre o acesso normal aos sites."
+      }
+    ],
+    "safetyWarnings": [
+      "Se utiliza rede corporativa ou universitária que exige proxy específico, consulte o suporte de TI da instituição antes de o desactivar."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas de ligação de rede no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Google Help — Corrigir erros de ligação no Chrome",
+        "url": "https://support.google.com/"
+      }
+    ],
+    "keywords": ["dns", "não abre páginas", "navegador", "proxy", "certificado", "sites"],
+    "relatedIds": ["wifi-nao-funciona", "nao-consigo-ligar-router"]
+  },
+  {
+    "id": "impressora-nao-imprime",
+    "slug": "impressora-nao-imprime",
+    "categoryId": "impressoras",
+    "categoryName": "Impressoras",
+    "title": "A impressora não imprime",
+    "shortDescription": "Como limpar a fila de impressão bloqueada, reiniciar o serviço Spooler e verificar tinta e papel.",
+    "description": "Quando envia um documento para imprimir e nada acontece — embora a impressora esteja ligada — o trabalho pode estar bloqueado na fila de impressão do Windows, ou o equipamento pode estar com falta de papel, tampa mal fechada ou definido noutro dispositivo predefinido.",
+    "illustrationKey": "impressoras",
+    "causes": [
+      "Documento corrompido a bloquear toda a fila de impressão.",
+      "O Windows está a enviar para outra impressora ou para 'Microsoft Print to PDF'.",
+      "Serviço Spooler de Impressão parado.",
+      "Falta de papel, tampa aberta ou luz de erro acesa na impressora."
+    ],
+    "symptoms": [
+      "O documento fica com estado 'A imprimir' ou 'Erro' indefinidamente na fila.",
+      "A impressora não reage nem puxa papel."
+    ],
+    "recommendedSolutions": [
+      "Cancelar todos os documentos pendentes na fila de impressão.",
+      "Confirmar a impressora predefinida e o estado no painel do aparelho.",
+      "Reiniciar o serviço Spooler de Impressão."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Limpar a fila de impressão e confirmar a impressora predefinida",
+        "whereToClick": "Abra 'Definições' > 'Bluetooth e dispositivos' > 'Impressoras e scanners'.",
+        "whatToLookFor": "O nome da sua impressora real na lista.",
+        "whatToSelect": "Clique no nome da impressora, seleccione 'Abrir fila de impressão' e, se houver documentos parados, clique no menu 'Impressora' (ou nos três pontos) > 'Cancelar todos os documentos'.",
+        "nextAction": "No ecrã anterior, clique em 'Imprimir página de teste' para verificar se comunica correctamente.",
+        "expectedResult": "Desbloqueia trabalhos presos que impediam novas impressões."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Reiniciar o serviço Spooler de Impressão",
+        "whereToClick": "Prima Win + R, escreva `services.msc` e prima Enter.",
+        "whatToLookFor": "O serviço chamado 'Spooler de Impressão' (Print Spooler).",
+        "whatToSelect": "Clique com o botão direito sobre 'Spooler de Impressão' e seleccione 'Reiniciar'.",
+        "nextAction": "Desligue e volte a ligar também o botão de energia da impressora e teste imprimir uma página.",
+        "expectedResult": "Restaura a fila de impressão do Windows quando esta deixa de responder."
+      }
+    ],
+    "safetyWarnings": [
+      "Antes de desligar cabos de energia da impressora, aguarde que os carros de tinteiros parem completamente."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas de ligação e impressão no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "HP Support — A impressora não imprime",
+        "url": "https://support.hp.com/"
+      }
+    ],
+    "keywords": ["impressora", "não imprime", "fila impressão", "spooler", "documento preso"],
+    "relatedIds": ["impressora-offline", "impressora-nao-reconhecida", "papel-preso"],
+    "isFrequent": true
+  },
+  {
+    "id": "impressora-offline",
+    "slug": "impressora-aparece-offline",
+    "categoryId": "impressoras",
+    "categoryName": "Impressoras",
+    "title": "A impressora aparece offline",
+    "shortDescription": "Como tirar a impressora do estado Offline e restabelecer a comunicação por Wi-Fi ou cabo USB.",
+    "description": "O estado 'Offline' significa que o computador não consegue comunicar com a impressora naquele momento. Isso ocorre frequentemente quando a impressora Wi-Fi mudou de endereço na rede, perdeu ligação ao router ou ficou marcada em modo 'Utilizar impressora offline' no Windows.",
+    "illustrationKey": "impressoras",
+    "causes": [
+      "Opção 'Utilizar impressora offline' activada na fila de impressão.",
+      "Impressora e computador ligados a redes Wi-Fi diferentes (ex.: rede de convidados).",
+      "Cabo USB solto ou impressora em suspensão profunda.",
+      "Endereço IP da impressora alterado pelo router após corte de luz."
+    ],
+    "symptoms": [
+      "O estado da impressora nas Definições mostra 'Offline'.",
+      "Os documentos acumulam-se na fila sem avançar."
+    ],
+    "recommendedSolutions": [
+      "Desmarcar 'Utilizar impressora offline' na fila de impressão.",
+      "Reiniciar a impressora e confirmar que está na mesma rede Wi-Fi do PC.",
+      "Remover e voltar a adicionar a impressora nas Definições."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Desmarcar o modo offline na fila de impressão",
+        "whereToClick": "Abra o Painel de Controlo (pesquise 'Painel de Controlo' no menu Iniciar) > 'Ver dispositivos e impressoras'.",
+        "whatToLookFor": "O ícone da sua impressora.",
+        "whatToSelect": "Clique com o botão direito sobre a impressora e seleccione 'Ver o que está a imprimir'.",
+        "nextAction": "Clique no menu 'Impressora' no topo da janela e certifique-se de que 'Utilizar impressora offline' e 'Pausar impressão' NÃO têm visto marcado.",
+        "expectedResult": "Coloca o estado da impressora de volta em linha se tivesse sido pausada manualmente."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Confirmar rede Wi-Fi e readicionar se necessário",
+        "whereToClick": "Verifique no visor da impressora ou no LED Wi-Fi se está ligada à mesma rede sem fios do computador.",
+        "whatToLookFor": "Luz Wi-Fi azul/verde fixa (se estiver a piscar, perdeu a ligação ao router).",
+        "whatToSelect": "Desligue a impressora da tomada por 30 segundos e volte a ligar. No PC, abra 'Definições' > 'Impressoras e scanners'.",
+        "nextAction": "Se continuar offline, clique na impressora > 'Remover' e depois clique em 'Adicionar dispositivo' para que o Windows detecte o novo endereço IP.",
+        "expectedResult": "Actualiza a ligação entre o Windows e a impressora na rede."
+      }
+    ],
+    "safetyWarnings": [
+      "Certifique-se de que desactivou temporariamente qualquer VPN no computador, pois uma VPN impede o computador de ver impressoras na rede local."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Windows 10/11 e impressoras USB ou Wi-Fi",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Resolução de problemas de estado offline da impressora",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "HP Support — Impressora offline no Windows",
+        "url": "https://support.hp.com/"
+      }
+    ],
+    "keywords": ["offline", "desligada", "impressora", "rede", "wifi"],
+    "relatedIds": ["impressora-nao-imprime", "impressora-nao-reconhecida"]
+  },
+  {
+    "id": "papel-preso",
+    "slug": "papel-fica-preso",
+    "categoryId": "impressoras",
+    "categoryName": "Impressoras",
+    "title": "O papel fica preso",
+    "shortDescription": "Como retirar papel encravado com segurança sem rasgar folhas nem danificar os rolos da impressora.",
+    "description": "O encravamento de papel ocorre quando uma folha entra torta, está húmida, amarrotada ou os rolos de alimentação acumularam pó. Puxar o papel na direcção errada ou com a impressora ligada pode partir peças plásticas sensíveis.",
+    "illustrationKey": "impressoras",
+    "causes": [
+      "Folhas húmidas, dobradas ou coladas entre si na bandeja.",
+      "Guias laterais da bandeja mal ajustadas à largura do papel.",
+      "Excesso de papel acima do limite máximo da bandeja.",
+      "Pó ou fragmentos de papel presos nos rolos."
+    ],
+    "symptoms": [
+      "A impressora faz ruído e pára com uma folha visível a meio caminho.",
+      "Surge o aviso 'Encravamento de papel' (Paper Jam) no ecrã ou visor."
+    ],
+    "recommendedSolutions": [
+      "Desligar a impressora da tomada antes de abrir as tampas.",
+      "Retirar o papel devagar usando as duas mãos na direcção normal de saída.",
+      "Limpar e alinhar o papel na bandeja antes de voltar a ligar."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Desligar o equipamento e abrir o acesso traseiro ou frontal",
+        "whereToClick": "Prima o botão de energia para desligar a impressora e retire o cabo da tomada eléctrica.",
+        "whatToLookFor": "A bandeja de papel, a tampa frontal de tinteiros/toner e a porta de acesso traseira.",
+        "whatToSelect": "Retire primeiro as folhas soltas da bandeja para ter espaço livre.",
+        "nextAction": "Aguarde que quaisquer peças móveis ou fusores quentes (em impressoras laser) arrefeçam.",
+        "expectedResult": "Garante segurança eléctrica e evita que os motores rodem enquanto retira a folha."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Retirar a folha presa suavemente com as duas mãos",
+        "whereToClick": "Localize o papel encravado pela abertura onde for mais acessível.",
+        "whatToLookFor": "Se a folha está presa por inteiro ou se algum pedaço ficou rasgado nos cantos.",
+        "whatToSelect": "Segure a folha com as duas mãos e puxe lentamente, de forma contínua e firme, no sentido normal da saída de papel.",
+        "nextAction": "Verifique com uma lanterna se não ficaram restos rasgados dentro do mecanismo. Feche bem as tampas, alinhe um maço pequeno de papel seco na bandeja, ajuste as guias e volte a ligar.",
+        "expectedResult": "Limpa o trajecto do papel e elimina a mensagem de erro."
+      }
+    ],
+    "safetyWarnings": [
+      "NUNCA utilize facas, tesouras, chaves de fendas ou pinças metálicas dentro da impressora para puxar papel.",
+      "Em impressoras a laser, o conjunto fusor interno atinge temperaturas muito altas; aguarde 10 a 15 minutos após desligar antes de tocar no interior."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Impressoras jacto de tinta e laser",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "HP Support — Corrigir erro de encravamento de papel",
+        "url": "https://support.hp.com/"
+      }
+    ],
+    "keywords": ["papel preso", "encravado", "paper jam", "folha", "impressora"],
+    "relatedIds": ["impressora-nao-imprime", "impressao-com-falhas"]
+  },
+  {
+    "id": "impressora-nao-reconhecida",
+    "slug": "impressora-nao-reconhecida",
+    "categoryId": "impressoras",
+    "categoryName": "Impressoras",
+    "title": "A impressora não é reconhecida",
+    "shortDescription": "Como resolver quando o computador não detecta a impressora ligada por cabo USB ou na rede Wi-Fi.",
+    "description": "Se acabou de ligar uma impressora ao computador e ela não aparece na lista de dispositivos, a causa pode ser um cabo USB com defeito, ordem errada de instalação ou um controlador incompatível.",
+    "illustrationKey": "impressoras",
+    "causes": [
+      "Cabo USB demasiado longo, danificado ou ligado através de adaptador sem energia.",
+      "Impressora ligada à tomada mas não ligada no botão Power.",
+      "Controlador em falta ou corrompido no sistema operativo.",
+      "Impressora Wi-Fi ainda não configurada na rede local."
+    ],
+    "symptoms": [
+      "A impressora não surge em 'Impressoras e scanners'.",
+      "Aparece como 'Dispositivo desconhecido' no Gestor de Dispositivos."
+    ],
+    "recommendedSolutions": [
+      "Ligar directamente noutra porta USB e testar outro cabo USB-B se possível.",
+      "Utilizar a detecção manual em 'Impressoras e scanners'.",
+      "Instalar o pacote oficial de controladores do fabricante."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verificar a ligação física USB e reiniciar ambos os equipamentos",
+        "whereToClick": "Desligue o cabo USB da impressora e do computador.",
+        "whatToLookFor": "Portas USB directas no computador e estado da energia da impressora.",
+        "whatToSelect": "Confirme que a impressora está ligada e sem luzes de erro a piscar, e ligue o cabo USB directamente numa porta diferente do PC.",
+        "nextAction": "Se for impressora Wi-Fi, confirme no ecrã da impressora que ela está ligada exactamente à mesma rede Wi-Fi do computador.",
+        "expectedResult": "Força o Windows a iniciar nova detecção Plug and Play."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Adicionar manualmente nas Definições do Windows",
+        "whereToClick": "Abra 'Definições' > 'Bluetooth e dispositivos' > 'Impressoras e scanners'.",
+        "whatToLookFor": "O botão 'Adicionar dispositivo' no topo.",
+        "whatToSelect": "Clique em 'Adicionar dispositivo'. Se não aparecer na busca automática, clique em 'Adicionar manualmente'.",
+        "nextAction": "Escolha 'Adicionar uma impressora local ou de rede com definições manuais' ou 'A impressora que pretendo não está na lista' e siga o assistente.",
+        "expectedResult": "O sistema localiza e associa a impressora correctamente."
+      }
+    ],
+    "safetyWarnings": [
+      "Alguns fabricantes exigem que execute primeiro o instalador do controlador e só ligue o cabo USB quando o assistente o pedir."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "10 a 15 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Instalar uma impressora no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "HP Support — O computador não detecta a impressora",
+        "url": "https://support.hp.com/"
+      }
+    ],
+    "keywords": ["não reconhecida", "não detecta", "cabo usb", "instalar impressora"],
+    "relatedIds": ["nao-consigo-instalar-controlador-impressora", "impressora-offline"]
+  },
+  {
+    "id": "impressao-com-falhas",
+    "slug": "impressao-sai-com-falhas",
+    "categoryId": "impressoras",
+    "categoryName": "Impressoras",
+    "title": "A impressão sai com falhas",
+    "shortDescription": "Como corrigir páginas com riscas brancas, cores trocadas, manchas ou texto cortado.",
+    "description": "Quando as folhas impressas saem desbotadas, com linhas horizontais falhadas ou texto desalinhado, o problema costuma estar em bicos da cabeça de impressão entupidos por falta de uso, níveis baixos de tinta ou necessidade de alinhamento.",
+    "illustrationKey": "impressoras",
+    "causes": [
+      "Cabeça de impressão parcialmente entupida por tinta seca.",
+      "Tinteiros ou toner quase no fim.",
+      "Cabeça de impressão desalinhada após substituição de tinteiro.",
+      "Modo de impressão configurado para 'Rascunho' ou tipo de papel errado."
+    ],
+    "symptoms": [
+      "Linhas brancas a cortar o texto ou fotografias.",
+      "Uma das cores (preto, azul, magenta ou amarelo) não aparece na folha."
+    ],
+    "recommendedSolutions": [
+      "Verificar níveis de tinta/toner.",
+      "Executar a limpeza automática de cabeças de impressão pelo utilitário oficial.",
+      "Executar o alinhamento de impressão e verificar a qualidade nas propriedades."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Confirmar qualidade de impressão e níveis de tinta",
+        "whereToClick": "Antes de imprimir, na janela de impressão do programa, clique em 'Propriedades da impressora' ou 'Preferências'.",
+        "whatToLookFor": "A opção 'Qualidade de impressão' e 'Tipo de papel'.",
+        "whatToSelect": "Mude de 'Rascunho' para 'Normal' e confirme que está seleccionado 'Papel normal'.",
+        "nextAction": "Verifique também no visor ou aplicação da impressora se algum tinteiro está vazio.",
+        "expectedResult": "Elimina falhas causadas por definições económicas de impressão."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Executar limpeza e alinhamento das cabeças de impressão",
+        "whereToClick": "Abra o software oficial da sua impressora (ou Painel de Controlo > Dispositivos e Impressoras > Preferências de impressão > Manutenção).",
+        "whatToLookFor": "As ferramentas 'Limpar cabeças de impressão' (ou Limpar tinteiros) e 'Alinhar cabeças'.",
+        "whatToSelect": "Execute uma limpeza de nível normal e imprima a página de verificação de jactos.",
+        "nextAction": "Se ainda apresentar pequenas falhas, aguarde 10 minutos e execute mais uma limpeza seguida de 'Alinhar cabeças de impressão'.",
+        "expectedResult": "Desentope os micro-injectores e devolve nitidez ao texto e às cores."
+      }
+    ],
+    "safetyWarnings": [
+      "Não execute limpezas profundas mais de 2 ou 3 vezes seguidas, pois consome muita tinta e enche a almofada interna de resíduos."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 a 15 minutos",
+    "appliesTo": "Impressoras jacto de tinta e multifunções",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "HP Support — Corrigir qualidade de impressão fraca ou falhada",
+        "url": "https://support.hp.com/"
+      }
+    ],
+    "keywords": ["falhas", "riscas", "desbotada", "tinta", "cabeça de impressão", "manchas"],
+    "relatedIds": ["impressora-nao-imprime", "papel-preso"]
+  },
+  {
+    "id": "nao-consigo-instalar-controlador-impressora",
+    "slug": "nao-consigo-instalar-controlador-impressora",
+    "categoryId": "impressoras",
+    "categoryName": "Impressoras",
+    "title": "Não consigo instalar o controlador da impressora",
+    "shortDescription": "Como obter e instalar correctamente o driver oficial da sua impressora no Windows sem erros.",
+    "description": "Sem o controlador (driver) adequado, o Windows pode não reconhecer todas as funções da impressora, como digitalização (scanner) ou impressão frente e verso, ou falhar durante a instalação.",
+    "illustrationKey": "impressoras",
+    "causes": [
+      "Utilização de CD antigo desactualizado para versões recentes do Windows.",
+      "Tentativa de instalar controlador para arquitectura errada (32 bits vs 64 bits).",
+      "Restos de uma instalação anterior falhada a bloquear o novo instalador."
+    ],
+    "symptoms": [
+      "A barra de instalação pára a meio ou fecha com erro.",
+      "A impressora imprime caracteres estranhos ou o scanner não funciona."
+    ],
+    "recommendedSolutions": [
+      "Procurar actualizações opcionais no Windows Update.",
+      "Descarregar o pacote completo directamente do site oficial do fabricante.",
+      "Remover instalações parciais anteriores e reiniciar antes de instalar."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verificar se o Windows Update possui o controlador oficial",
+        "whereToClick": "Ligue a impressora ao PC e abra 'Definições' > 'Windows Update' > 'Opções avançadas'.",
+        "whatToLookFor": "A secção 'Actualizações opcionais' > 'Actualizações de controladores'.",
+        "whatToSelect": "Se aparecer o nome da marca da sua impressora, marque a caixa e clique em 'Transferir e instalar'.",
+        "nextAction": "Reinicie o computador quando a instalação terminar.",
+        "expectedResult": "Instala automaticamente o controlador assinado digitalmente para a sua versão do Windows."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Descarregar o pacote completo do site oficial do fabricante",
+        "whereToClick": "Identifique o modelo exacto na parte frontal ou etiqueta da impressora (ex.: HP LaserJet M111w, Epson L3250).",
+        "whatToLookFor": "A secção de Suporte / Software e Controladores no site oficial da marca (HP, Canon, Epson, Brother).",
+        "whatToSelect": "Confirme que a versão do Windows detectada no site corresponde à sua (ex.: Windows 11 64-bit) e descarregue o pacote recomendado.",
+        "nextAction": "Antes de executar, remova qualquer entrada antiga da impressora em 'Definições' > 'Impressoras e scanners', reinicie o PC e execute o instalador como administrador.",
+        "expectedResult": "Instala os controladores completos de impressão e digitalização sem conflitos."
+      }
+    ],
+    "safetyWarnings": [
+      "Nunca descarregue 'drivers de impressora' de sites genéricos ou motores de pesquisa duvidosos; utilize exclusivamente o Windows Update ou o site oficial da marca."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "15 a 20 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Transferir e instalar os controladores de impressora mais recentes",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "HP Support — Transferência de software e controladores",
+        "url": "https://support.hp.com/"
+      }
+    ],
+    "keywords": ["controlador", "driver", "instalar impressora", "scanner", "cd"],
+    "relatedIds": ["impressora-nao-reconhecida", "como-actualizar-controladores"]
+  },
+  {
+    "id": "telemovel-lento",
+    "slug": "telemovel-esta-lento",
+    "categoryId": "telemoveis",
+    "categoryName": "Telemóveis",
+    "title": "O telemóvel está lento",
+    "shortDescription": "Como melhorar a fluidez do smartphone Android ou iPhone libertando memória e actualizando o sistema.",
+    "description": "Com o tempo, o acumular de aplicações em segundo plano, falta de espaço livre interno e cache excessiva fazem o telemóvel responder com atraso ao abrir mensagens, câmara ou navegador.",
+    "illustrationKey": "telemoveis",
+    "causes": [
+      "Armazenamento interno quase cheio (menos de 10% disponível).",
+      "Muitas aplicações pesadas abertas em segundo plano.",
+      "Sistema operativo ou aplicações desactualizados.",
+      "Reinício raramente efectuado (meses sem reiniciar)."
+    ],
+    "symptoms": [
+      "O teclado demora a aparecer ou as letras surgem com atraso.",
+      "Deslocar ecrãs ou abrir a câmara provoca engasgos."
+    ],
+    "recommendedSolutions": [
+      "Reiniciar o telemóvel pelo menos uma vez por semana.",
+      "Libertar armazenamento removendo vídeos pesados e aplicações sem uso.",
+      "Limpar a cache de aplicações pesadas (Android) e actualizar o sistema."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Reiniciar o dispositivo e verificar espaço livre",
+        "whereToClick": "Mantenha o botão lateral de energia premido e seleccione 'Reiniciar'.",
+        "whatToLookFor": "Após ligar, abra 'Definições' > 'Armazenamento' (Android) ou 'Definições' > 'Geral' > 'Armazenamento do iPhone'.",
+        "whatToSelect": "Verifique se tem pelo menos 3 GB a 5 GB de espaço livre.",
+        "nextAction": "Se estiver quase cheio, elimine ficheiros duplicados, vídeos grandes já guardados na nuvem e aplicações que não abre há meses.",
+        "expectedResult": "Limpa a memória temporária e dá espaço de trabalho ao sistema operativo."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Actualizar aplicações e reduzir processos em segundo plano",
+        "whereToClick": "Abra a Google Play Store ou a App Store.",
+        "whatToLookFor": "O seu ícone de perfil no canto superior direito > 'Gerir apps e dispositivo' > 'Actualizações disponíveis'.",
+        "whatToSelect": "Toque em 'Actualizar tudo' estando ligado ao Wi-Fi.",
+        "nextAction": "No Android, vá também a 'Definições' > 'Aplicações', seleccione aplicações muito pesadas (como navegadores ou redes sociais) > 'Armazenamento' > 'Limpar cache' (NÃO toque em Limpar dados).",
+        "expectedResult": "Corrige falhas de desempenho conhecidas e melhora a velocidade de resposta."
+      }
+    ],
+    "safetyWarnings": [
+      "No Android, toque apenas em 'Limpar cache', nunca em 'Limpar dados/armazenamento', pois isso apaga a sua sessão e ficheiros locais dessa aplicação.",
+      "Evite instalar aplicações chamadas 'Booster de RAM' ou 'Limpador mágico'; muitas apenas exibem publicidade e consomem ainda mais bateria."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Android 11+ e iOS 15+",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Google Help — Corrigir um dispositivo Android lento ou que bloqueia",
+        "url": "https://support.google.com/"
+      }
+    ],
+    "keywords": ["telemóvel lento", "android lento", "trava", "cache", "memória"],
+    "relatedIds": ["armazenamento-cheio", "aplicacoes-fecham-sozinhas", "bateria-descarrega-rapidamente"],
+    "isFrequent": true
+  },
+  {
+    "id": "bateria-descarrega-rapidamente",
+    "slug": "bateria-descarrega-rapidamente",
+    "categoryId": "telemoveis",
+    "categoryName": "Telemóveis",
+    "title": "A bateria descarrega rapidamente",
+    "shortDescription": "Como identificar aplicações que consomem energia em segundo plano e ajustar brilho, localização e sincronização.",
+    "description": "Quando a bateria perde carga em poucas horas mesmo com pouca utilização, o problema costuma estar em brilho do ecrã no máximo, sinal fraco de rede móvel, aplicações mal optimizadas em segundo plano ou desgaste natural da própria bateria após anos de uso.",
+    "illustrationKey": "telemoveis",
+    "causes": [
+      "Brilho do ecrã elevado e tempo de bloqueio longo.",
+      "Aplicação com erro a consumir bateria em segundo plano.",
+      "GPS, Bluetooth ou procura de sinal 4G/5G constante em zonas com pouca cobertura.",
+      "Bateria envelhecida com capacidade máxima reduzida."
+    ],
+    "symptoms": [
+      "A percentagem cai rapidamente mesmo com o telemóvel no bolso.",
+      "O aparelho aquece na parte traseira durante o uso normal."
+    ],
+    "recommendedSolutions": [
+      "Consultar o gráfico de uso da bateria para descobrir qual a aplicação culpada.",
+      "Activar o brilho automático e reduzir o tempo de suspensão do ecrã.",
+      "Restringir actividade em segundo plano das aplicações que consomem em excesso."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Identificar o que mais consome bateria",
+        "whereToClick": "Abra 'Definições' > 'Bateria' > 'Utilização da bateria'.",
+        "whatToLookFor": "A lista de aplicações no topo com percentagens elevadas fora do normal.",
+        "whatToSelect": "Toque na aplicação suspeita (ex.: uma rede social ou jogo que nem abriu hoje) e escolha 'Restringir' na utilização em segundo plano (ou desactive 'Actualização em segundo plano' no iOS).",
+        "nextAction": "Se for uma aplicação desconhecida instalada recentemente, desinstale-a.",
+        "expectedResult": "Interrompe o consumo oculto de energia quando o ecrã está desligado."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Optimizar ecrã e ligações",
+        "whereToClick": "Aceda a 'Definições' > 'Ecrã'.",
+        "whatToLookFor": "'Brilho adaptável/automático' e 'Tempo limite do ecrã'.",
+        "whatToSelect": "Active o brilho adaptável e reduza o bloqueio automático do ecrã para 30 segundos ou 1 minuto.",
+        "nextAction": "Active a 'Poupança de bateria' quando precisar de autonomia prolongada e evite deixar o telemóvel exposto ao sol ou calor extremo.",
+        "expectedResult": "Aumenta significativamente as horas de utilização por carregamento."
+      }
+    ],
+    "safetyWarnings": [
+      "Se a tampa traseira ou o ecrã do telemóvel estiverem levantados/inchados por causa da bateria, pare imediatamente de o carregar e leve a um centro de reparação autorizado."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Android e iOS",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Google Help — Tirar o máximo partido da bateria do dispositivo Android",
+        "url": "https://support.google.com/"
+      }
+    ],
+    "keywords": ["bateria", "descarrega", "autonomia", "poupança", "aquece"],
+    "relatedIds": ["telemovel-nao-carrega", "telemovel-lento"]
+  },
+  {
+    "id": "telemovel-nao-carrega",
+    "slug": "telemovel-nao-carrega",
+    "categoryId": "telemoveis",
+    "categoryName": "Telemóveis",
+    "title": "O telemóvel não carrega",
+    "shortDescription": "Verificações seguras do cabo, adaptador de parede, porta USB-C/Lightning e limpeza de cotão acumulado.",
+    "description": "Na grande maioria das vezes em que um telemóvel deixa de carregar ou só carrega quando se mexe no cabo, a falha deve-se a um cabo partido internamente, um carregador danificado ou poeira compactada no fundo da entrada de carregamento.",
+    "illustrationKey": "telemoveis",
+    "causes": [
+      "Cabo USB partido internamente ou carregador avariado.",
+      "Cotão e sujidade acumulados na entrada de carregamento a impedir o encaixe total da ficha.",
+      "Humidade detectada na porta USB.",
+      "Bateria completamente descarregada a precisar de vários minutos antes de acender o ecrã."
+    ],
+    "symptoms": [
+      "Não aparece o ícone do raio ao ligar o carregador.",
+      "Carregamento intermitente ao mexer no cabo.",
+      "Mensagem 'Humidade ou detritos na porta USB'."
+    ],
+    "recommendedSolutions": [
+      "Testar outro cabo e outro carregador certificados numa tomada funcional.",
+      "Inspeccionar a entrada USB-C/Lightning com uma lanterna (sem usar objectos metálicos).",
+      "Reiniciar o aparelho se houver bloqueio de software."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Testar cabo, carregador e tomada por substituição",
+        "whereToClick": "Desligue o carregador actual da tomada e do telemóvel.",
+        "whatToLookFor": "Dobras junto às pontas do cabo ou pinos escurecidos.",
+        "whatToSelect": "Teste primeiro com outro cabo USB em bom estado ligado a um carregador de parede original ou certificado (evite portas USB fracas de computador durante o teste).",
+        "nextAction": "Se a bateria estava a 0%, deixe ligado durante pelo menos 15 minutos antes de tentar ligar o ecrã.",
+        "expectedResult": "Confirma se o problema estava no cabo ou no adaptador de tomada."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Inspeccionar e limpar sujidade com segurança",
+        "whereToClick": "Desligue totalmente o telemóvel.",
+        "whatToLookFor": "Com uma lanterna, observe o fundo da entrada de carregamento para ver se há cotão de bolso prensado que impeça a ficha de entrar até ao fim.",
+        "whatToSelect": "Se vir cotão solto e NÃO usar nada metálico, utilize apenas ar seco suave ou um palito de madeira/plástico com extremo cuidado nas bordas sem raspar os pinos centrais.",
+        "nextAction": "Se apareceu aviso de humidade, mantenha o aparelho desligado num local seco e arejado durante várias horas antes de ligar qualquer cabo.",
+        "expectedResult": "A ficha volta a encaixar firmemente com um clique suave e o carregamento estabiliza."
+      }
+    ],
+    "safetyWarnings": [
+      "NUNCA insira agulhas, alfinetes ou clips metálicos na porta de carregamento: podem causar curto-circuito e danificar permanentemente a placa.",
+      "Nunca carregue o telemóvel se a entrada estiver molhada ou se o carregador aquecer em demasia."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Android e iOS",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Google Help — Corrigir um dispositivo Android que não carrega",
+        "url": "https://support.google.com/"
+      }
+    ],
+    "keywords": ["não carrega", "carregador", "cabo", "porta usb", "bateria"],
+    "relatedIds": ["bateria-descarrega-rapidamente", "computador-nao-liga"]
+  },
+  {
+    "id": "aplicacoes-fecham-sozinhas",
+    "slug": "aplicacoes-fecham-sozinhas",
+    "categoryId": "telemoveis",
+    "categoryName": "Telemóveis",
+    "title": "As aplicações fecham sozinhas",
+    "shortDescription": "Como corrigir aplicações que encerram abruptamente ou apresentam o erro 'A aplicação pára continuamente'.",
+    "description": "Quando uma aplicação fecha sozinha logo após abrir ou durante o uso, o motivo costuma ser uma versão desactualizada incompatível com o sistema, cache corrompida, falta de memória livre ou falha no componente WebView do sistema Android.",
+    "illustrationKey": "telemoveis",
+    "causes": [
+      "Aplicação ou Android System WebView desactualizado.",
+      "Cache da aplicação corrompida.",
+      "Pouco espaço de armazenamento interno disponível.",
+      "Erro temporário do próprio programador da aplicação."
+    ],
+    "symptoms": [
+      "A aplicação abre por 1 ou 2 segundos e volta para o ecrã inicial.",
+      "Aparece uma janela a indicar 'A app parou' ou 'Fecha continuamente'."
+    ],
+    "recommendedSolutions": [
+      "Actualizar a aplicação e o sistema na loja oficial.",
+      "Forçar paragem e limpar a cache da aplicação afectada.",
+      "Reinstalar a aplicação caso o erro persista."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Actualizar a aplicação e componentes do sistema",
+        "whereToClick": "Abra a Google Play Store (ou App Store).",
+        "whatToLookFor": "Actualizações para a aplicação que está a fechar e também para 'Android System WebView' e 'Google Chrome'.",
+        "whatToSelect": "Toque em 'Actualizar' em todos eles.",
+        "nextAction": "Reinicie o telemóvel depois de concluir as actualizações.",
+        "expectedResult": "Resolve erros de compatibilidade conhecidos entre a aplicação e o sistema operativo."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Forçar paragem e limpar a cache da aplicação",
+        "whereToClick": "Abra 'Definições' > 'Aplicações' e seleccione a aplicação com erro.",
+        "whatToLookFor": "Os botões 'Forçar paragem' e 'Armazenamento e cache'.",
+        "whatToSelect": "Toque em 'Forçar paragem' e depois entre em 'Armazenamento e cache' e toque em 'Limpar cache'.",
+        "nextAction": "Abra novamente a aplicação. Se ainda assim fechar, faça cópia de segurança dos dados dessa app (se aplicável) e desinstale e volte a instalar pela loja oficial.",
+        "expectedResult": "Elimina ficheiros temporários corrompidos que provocavam o encerramento súbito."
+      }
+    ],
+    "safetyWarnings": [
+      "Antes de desinstalar uma aplicação de mensagens ou banco, confirme que possui as suas credenciais e cópia de segurança na nuvem."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Android e iOS",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Google Help — Corrigir uma app instalada que não está a funcionar",
+        "url": "https://support.google.com/"
+      }
+    ],
+    "keywords": ["fecha sozinha", "app parou", "crash", "webview", "erro app"],
+    "relatedIds": ["telemovel-lento", "armazenamento-cheio", "programa-apresenta-erros"]
+  },
+  {
+    "id": "telemovel-nao-encontra-wifi",
+    "slug": "telemovel-nao-encontra-redes-wifi",
+    "categoryId": "telemoveis",
+    "categoryName": "Telemóveis",
+    "title": "O telemóvel não encontra redes Wi-Fi",
+    "shortDescription": "Como resolver falhas no módulo Wi-Fi do smartphone, Modo de Avião e reposição das definições de rede.",
+    "description": "Se o telemóvel não mostra nenhuma rede Wi-Fi disponível ou o interruptor de Wi-Fi desliga-se sozinho logo após ser activado, pode haver um bloqueio temporário de software, Modo de Avião ou incompatibilidade com o canal do router.",
+    "illustrationKey": "telemoveis",
+    "causes": [
+      "Modo de Avião activo ou poupança extrema de bateria ligada.",
+      "Bloqueio temporário do módulo de rede no sistema operativo.",
+      "Router configurado num canal alto (12/13) não visível para alguns equipamentos."
+    ],
+    "symptoms": [
+      "A lista de redes Wi-Fi está vazia ou fica continuamente em 'A procurar...'.",
+      "O botão de Wi-Fi não permanece activado."
+    ],
+    "recommendedSolutions": [
+      "Alternar o Modo de Avião e reiniciar o telemóvel.",
+      "Esquecer redes antigas ou reiniciar o router.",
+      "Repor apenas as definições de rede (Wi-Fi/Bluetooth) sem apagar dados pessoais."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Reiniciar ligações e testar Modo de Avião",
+        "whereToClick": "Deslize o dedo do topo do ecrã para baixo para abrir os atalhos rápidos.",
+        "whatToLookFor": "Os ícones 'Modo de avião' e 'Wi-Fi'.",
+        "whatToSelect": "Active o 'Modo de avião' durante 15 segundos, desactive-o de seguida e ligue o 'Wi-Fi'.",
+        "nextAction": "Se ainda não detectar redes, reinicie completamente o telemóvel e confirme também se outros aparelhos vêem a mesma rede Wi-Fi.",
+        "expectedResult": "Reinicializa a antena sem fios do smartphone."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Repor apenas as definições de rede",
+        "whereToClick": "Abra 'Definições' > 'Sistema' > 'Opções de reposição' (ou no iPhone: 'Geral' > 'Transferir ou repor' > 'Repor').",
+        "whatToLookFor": "A opção específica 'Repor Wi-Fi, rede móvel e Bluetooth' (ou 'Repor definições de rede').",
+        "whatToSelect": "Seleccione essa opção e confirme (isto NÃO apaga fotografias nem aplicações, apenas palavras-passe Wi-Fi e emparelhamentos Bluetooth guardados).",
+        "nextAction": "Após o reinício, ligue novamente ao seu Wi-Fi introduzindo a palavra-passe.",
+        "expectedResult": "Elimina falhas persistentes de configuração de rede no telemóvel."
+      }
+    ],
+    "safetyWarnings": [
+      "Ao seleccionar a reposição de rede, confirme que escolheu APENAS 'Repor definições de rede/Wi-Fi' e NÃO 'Repor dados de fábrica'."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Android e iOS",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Google Help — Ligar a redes Wi-Fi no dispositivo Android",
+        "url": "https://support.google.com/"
+      }
+    ],
+    "keywords": ["telemóvel wifi", "não encontra wifi", "sem rede", "definições de rede"],
+    "relatedIds": ["wifi-nao-funciona", "computador-nao-encontra-wifi"]
+  },
+  {
+    "id": "armazenamento-cheio",
+    "slug": "armazenamento-telemovel-cheio",
+    "categoryId": "telemoveis",
+    "categoryName": "Telemóveis",
+    "title": "O armazenamento está cheio",
+    "shortDescription": "Como recuperar espaço no telemóvel eliminando ficheiros grandes, vídeos duplicados de mensagens e apps sem uso.",
+    "description": "Quando o armazenamento do telemóvel atinge o limite, deixa de ser possível tirar fotografias, actualizar aplicações ou até receber mensagens. Grande parte desse espaço costuma estar ocupada por vídeos pesados recebidos em conversas e ficheiros transferidos esquecidos.",
+    "illustrationKey": "telemoveis",
+    "causes": [
+      "Vídeos e imagens acumulados em aplicações de mensagens.",
+      "Fotografias guardadas localmente mesmo após já terem cópia de segurança na nuvem.",
+      "Ficheiros grandes na pasta Transferências e aplicações pesadas sem uso."
+    ],
+    "symptoms": [
+      "Aviso permanente 'Espaço de armazenamento quase cheio'.",
+      "A Play Store / App Store recusa instalar actualizações."
+    ],
+    "recommendedSolutions": [
+      "Analisar o armazenamento nas Definições para ver o que ocupa mais espaço.",
+      "Limpar ficheiros pesados e cópias locais após confirmar cópia na nuvem.",
+      "Desinstalar aplicações e jogos que não utiliza."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verificar o mapa de utilização do armazenamento",
+        "whereToClick": "Abra 'Definições' > 'Armazenamento' (ou 'Geral' > 'Armazenamento do iPhone').",
+        "whatToLookFor": "As categorias maiores: 'Aplicações', 'Vídeos', 'Imagens' e 'Lixo / Eliminados recentemente'.",
+        "whatToSelect": "Comece por verificar a pasta 'Lixo' ou 'Eliminados recentemente' na Galeria e esvazie o que já decidiu apagar.",
+        "nextAction": "De seguida, reveja os vídeos mais pesados na Galeria ou no gestor de ficheiros (como Files by Google) e apague os duplicados ou desnecessários.",
+        "expectedResult": "Recupera rapidamente vários gigabytes ocupados por ficheiros eliminados mas ainda retidos no lixo."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Gerir média de mensagens e aplicações inactivas",
+        "whereToClick": "Dentro das aplicações de mensagens (ex.: WhatsApp > Definições > Armazenamento e dados > Gerir armazenamento).",
+        "whatToLookFor": "Secções como 'Com mais de 5 MB' ou 'Reencaminhadas muitas vezes'.",
+        "whatToSelect": "Seleccione vídeos antigos pesados ou memes reencaminhados que não precisa de guardar e toque no ícone do caixote do lixo.",
+        "nextAction": "Volte a 'Definições' > 'Aplicações' e desinstale jogos ou aplicações grandes que não utiliza há mais de 3 meses.",
+        "expectedResult": "Mantém espaço livre saudável para actualizações e funcionamento suave do telemóvel."
+      }
+    ],
+    "safetyWarnings": [
+      "PERDA DE DADOS: Antes de apagar fotografias ou vídeos do telemóvel, certifique-se de que já fez cópia de segurança no computador ou num serviço na nuvem."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "15 minutos",
+    "appliesTo": "Android e iOS",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Google Help — Libertar espaço no dispositivo Android",
+        "url": "https://support.google.com/"
+      }
+    ],
+    "keywords": ["armazenamento cheio", "memória cheia", "sem espaço", "telemóvel", "fotos"],
+    "relatedIds": ["telemovel-lento", "disco-cheio", "aplicacoes-fecham-sozinhas"]
+  },
+  {
+    "id": "como-actualizar-windows",
+    "slug": "como-actualizar-windows",
+    "categoryId": "sistemas-operativos",
+    "categoryName": "Sistemas Operativos",
+    "title": "Como actualizar o Windows",
+    "shortDescription": "Guia passo a passo para manter o Windows 10 ou 11 actualizado com segurança através do Windows Update.",
+    "description": "As actualizações oficiais do Windows corrigem falhas de segurança, melhoram a compatibilidade com impressoras e redes, e trazem correcções de estabilidade. Manter o sistema actualizado é uma das formas mais eficazes de prevenir problemas técnicos.",
+    "illustrationKey": "sistemas-operativos",
+    "causes": [
+      "Actualizações pausadas temporariamente.",
+      "Computador raramente reiniciado para concluir actualizações pendentes.",
+      "Pouco espaço livre em disco ou ligação definida como 'Com contador'."
+    ],
+    "symptoms": [
+      "Ícone de aviso amarelo ou laranja junto ao botão Ligar/Desligar.",
+      "Mensagem 'O dispositivo não tem correcções de segurança importantes'."
+    ],
+    "recommendedSolutions": [
+      "Procurar e instalar actualizações directamente nas Definições do Windows.",
+      "Garantir espaço livre e ligação Wi-Fi ou cabo estável.",
+      "Reiniciar o computador após o descarregamento."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verificar ligação à Internet e espaço em disco",
+        "whereToClick": "Ligue o portátil ao carregador e confirme que tem ligação estável ao Wi-Fi ou cabo.",
+        "whatToLookFor": "Pelo menos 10 GB livres no disco C: no Explorador de Ficheiros.",
+        "whatToSelect": "Guarde quaisquer documentos em que esteja a trabalhar antes de iniciar actualizações grandes.",
+        "nextAction": "Avance para o Windows Update nas Definições.",
+        "expectedResult": "Previne interrupções durante a transferência e instalação."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Procurar e instalar actualizações no Windows Update",
+        "whereToClick": "Clique no menu Iniciar > 'Definições' > 'Windows Update' (ou 'Actualização e Segurança' no Windows 10).",
+        "whatToLookFor": "O botão 'Procurar actualizações' no topo direito.",
+        "whatToSelect": "Clique em 'Procurar actualizações' e aguarde que o sistema liste e transfira os pacotes disponíveis.",
+        "nextAction": "Quando aparecer o botão 'Reiniciar agora', clique nele e NÃO desligue o computador enquanto o ecrã indicar 'A trabalhar nas actualizações'.",
+        "expectedResult": "O sistema inicia actualizado com as mais recentes correcções de segurança e estabilidade."
+      }
+    ],
+    "safetyWarnings": [
+      "Nunca desligue o computador à força no botão enquanto as actualizações estão a ser aplicadas ('A trabalhar nas actualizações'), pois isso pode corromper o arranque."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "15 a 45 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Actualizar o Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["actualizar windows", "windows update", "actualização", "segurança"],
+    "relatedIds": ["resolver-erros-actualizacao", "como-actualizar-controladores", "como-instalar-windows"],
+    "isFrequent": true
+  },
+  {
+    "id": "como-instalar-windows",
+    "slug": "como-instalar-windows",
+    "categoryId": "sistemas-operativos",
+    "categoryName": "Sistemas Operativos",
+    "title": "Como instalar o Windows",
+    "shortDescription": "O que precisa de preparar antes de instalar o Windows 10 ou 11 usando a ferramenta oficial da Microsoft.",
+    "description": "Reinstalar o Windows de raiz é indicado quando o sistema apresenta erros graves impossíveis de reparar ou ao instalar um disco novo. Para evitar perda de dados e ficheiros modificados inseguros, deve utilizar sempre a Ferramenta de Criação de Suporte oficial da Microsoft.",
+    "illustrationKey": "sistemas-operativos",
+    "causes": [
+      "Troca de disco rígido ou SSD novo.",
+      "Sistema operativo gravemente corrompido sem recuperação."
+    ],
+    "symptoms": [
+      "O Windows não arranca mesmo após reparação automática.",
+      "Computador novo fornecido sem sistema operativo."
+    ],
+    "recommendedSolutions": [
+      "Fazer cópia de segurança completa de todos os ficheiros para um disco externo.",
+      "Criar uma pen USB de instalação oficial com pelo menos 8 GB.",
+      "Arrancar pela pen USB e seguir o assistente oficial de instalação."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Preparar cópia de segurança e pen USB oficial",
+        "whereToClick": "Num computador funcional, aceda ao site oficial da Microsoft ('Transferir o Windows 11' ou 'Windows 10' via support.microsoft.com).",
+        "whatToLookFor": "A secção 'Criar suporte de instalação do Windows'.",
+        "whatToSelect": "Descarregue a ferramenta Media Creation Tool, insira uma pen USB vazia de pelo menos 8 GB e escolha 'Unidade flash USB'.",
+        "nextAction": "Aguarde a conclusão da gravação na pen USB. Antes de usar no PC de destino, copie todos os documentos desse PC para um disco externo.",
+        "expectedResult": "Obtém uma pen USB de arranque oficial e segura."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Iniciar pela pen USB e concluir a instalação",
+        "whereToClick": "Ligue a pen USB ao computador de destino desligado, ligue o PC e prima a tecla do Menu de Arranque do fabricante (ex.: F12 na Dell/Lenovo, F9 na HP, F8/Esc noutras marcas).",
+        "whatToLookFor": "O nome da sua pen USB na lista de dispositivos de arranque.",
+        "whatToSelect": "Seleccione a pen USB, escolha o idioma Português e clique em 'Instalar agora'.",
+        "nextAction": "Siga as instruções no ecrã. Se tiver dúvidas sobre qual partição escolher ou precisar de manter dados sem formatar, utilize antes 'Definições > Sistema > Recuperação > Repor PC (Manter os meus ficheiros)'.",
+        "expectedResult": "Instala uma cópia limpa e genuína do sistema operativo."
+      }
+    ],
+    "safetyWarnings": [
+      "AVISO CRÍTICO DE PERDA DE DADOS: A criação da pen de instalação apaga tudo o que existir nessa pen USB. Além disso, apagar partições durante a instalação elimina definitivamente os ficheiros do computador."
+    ],
+    "difficulty": "Avançado",
+    "estimatedTime": "45 a 90 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Criar suporte de instalação para o Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["instalar windows", "formatar", "pen usb", "media creation tool", "windows 11"],
+    "relatedIds": ["como-criar-copia-seguranca", "como-actualizar-windows", "como-actualizar-controladores"]
+  },
+  {
+    "id": "como-actualizar-controladores",
+    "slug": "como-actualizar-controladores",
+    "categoryId": "sistemas-operativos",
+    "categoryName": "Sistemas Operativos",
+    "title": "Como actualizar controladores",
+    "shortDescription": "Maneiras seguras e oficiais de actualizar drivers de vídeo, som, Wi-Fi e impressora no Windows.",
+    "description": "Os controladores (drivers) são o software que permite ao Windows comunicar com as peças do computador (placa de vídeo, placa de som, Wi-Fi, touchpad). Actualizá-los por meios oficiais corrige falhas e melhora a estabilidade.",
+    "illustrationKey": "sistemas-operativos",
+    "causes": [
+      "Dispositivo a apresentar falhas após grande actualização do Windows.",
+      "Símbolo de aviso amarelo no Gestor de Dispositivos."
+    ],
+    "symptoms": [
+      "Som, Wi-Fi ou resolução de ecrã deixaram de funcionar correctamente.",
+      "Ecrã azul ao utilizar determinada função."
+    ],
+    "recommendedSolutions": [
+      "Verificar Actualizações Opcionais no Windows Update.",
+      "Procurar actualização no Gestor de Dispositivos.",
+      "Descarregar o pacote oficial directamente do fabricante do computador."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verificar controladores opcionais no Windows Update",
+        "whereToClick": "Abra 'Definições' > 'Windows Update' > 'Opções avançadas'.",
+        "whatToLookFor": "A linha 'Actualizações opcionais'.",
+        "whatToSelect": "Clique para expandir 'Actualizações de controladores', marque os controladores relevantes (rede, áudio, sistema) e clique em 'Transferir e instalar'.",
+        "nextAction": "Reinicie o computador caso seja solicitado.",
+        "expectedResult": "Instala versões testadas e assinadas pela Microsoft e pelos fabricantes."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Actualizar manualmente pelo Gestor de Dispositivos",
+        "whereToClick": "Clique com o botão direito no botão Iniciar e seleccione 'Gestor de Dispositivos'.",
+        "whatToLookFor": "O dispositivo com falha ou com triângulo amarelo (em Placas de rede, Placas gráficas, etc.).",
+        "whatToSelect": "Clique com o botão direito sobre o dispositivo > 'Actualizar controlador' > 'Procurar controladores automaticamente'.",
+        "nextAction": "Se o Windows indicar que os melhores controladores já estão instalados mas o erro continuar, visite o site oficial da marca do seu PC (HP, Dell, Lenovo) e descarregue o driver específico pelo número de série.",
+        "expectedResult": "Garante que o hardware utiliza a versão mais recente e compatível."
+      }
+    ],
+    "safetyWarnings": [
+      "Evite programas de terceiros chamados 'Driver Booster' ou 'Driver Updater' gratuitos que instalam controladores genéricos incompatíveis ou publicidade."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "10 a 20 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Actualizar controladores manualmente no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Dell Support — Transferir e instalar controladores oficiais",
+        "url": "https://www.dell.com/support/home/pt-pt"
+      }
+    ],
+    "keywords": ["controladores", "drivers", "gestor de dispositivos", "actualizar driver"],
+    "relatedIds": ["ecra-azul", "som-nao-funciona", "computador-nao-reconhece-wifi"]
+  },
+  {
+    "id": "como-criar-copia-seguranca",
+    "slug": "como-criar-copia-seguranca",
+    "categoryId": "sistemas-operativos",
+    "categoryName": "Sistemas Operativos",
+    "title": "Como criar uma cópia de segurança",
+    "shortDescription": "Como proteger os seus documentos, fotografias e projectos num disco externo ou pen USB usando o Histórico de Ficheiros.",
+    "description": "Uma avaria súbita no disco, um roubo ou um vírus podem fazer desaparecer anos de documentos e fotografias num instante. Criar cópias de segurança regulares fora do computador é a única forma garantida de nunca perder os seus ficheiros.",
+    "illustrationKey": "sistemas-operativos",
+    "causes": [
+      "Necessidade de proteger ficheiros importantes antes de formatar, actualizar ou viajar.",
+      "Prevenção contra falhas de hardware ou ataques de ransomware."
+    ],
+    "symptoms": [
+      "Ficheiros guardados apenas num único disco interno sem cópia externa."
+    ],
+    "recommendedSolutions": [
+      "Configurar o 'Histórico de Ficheiros' do Windows para um disco externo.",
+      "Copiar manualmente pastas principais (Documentos, Imagens, Ambiente de Trabalho) para um disco externo ou nuvem."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Ligar uma unidade externa com espaço suficiente",
+        "whereToClick": "Ligue um disco externo ou pen USB de grande capacidade ao computador.",
+        "whatToLookFor": "O disco externo a aparecer em 'Este PC' no Explorador de Ficheiros e o espaço livre disponível.",
+        "whatToSelect": "Confirme que a unidade externa tem espaço maior do que o total das suas pastas Documentos, Imagens e Ambiente de Trabalho.",
+        "nextAction": "Para cópia rápida imediata, abra 'Este PC' > o seu utilizador, copie as pastas 'Documentos', 'Imagens', 'Música', 'Vídeos' e 'Ambiente de Trabalho' e cole numa pasta datada dentro do disco externo.",
+        "expectedResult": "Cria uma cópia física imediata dos seus ficheiros fora do computador."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Activar cópias automáticas com o Histórico de Ficheiros",
+        "whereToClick": "Clique em Iniciar, escreva 'Histórico de Ficheiros' e abra o painel correspondente no Painel de Controlo.",
+        "whatToLookFor": "O botão 'Seleccionar unidade' no painel esquerdo.",
+        "whatToSelect": "Escolha o disco externo ligado e clique em 'Activar'.",
+        "nextAction": "Sempre que ligar esse disco externo ao PC, o Windows guardará automaticamente as alterações dos seus ficheiros.",
+        "expectedResult": "Mantém versões anteriores dos documentos protegidas fora do disco principal."
+      }
+    ],
+    "safetyWarnings": [
+      "Uma cópia de segurança guardada apenas noutra pasta do MESMO disco interno não protege contra avaria física do disco. Guarde sempre num dispositivo externo ou na nuvem.",
+      "Após concluir a cópia, utilize 'Remover hardware com segurança' antes de desligar o disco externo."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "15 a 30 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Cópia de segurança e restauro no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["cópia de segurança", "backup", "proteger ficheiros", "disco externo", "histórico"],
+    "relatedIds": ["como-instalar-windows", "nao-reconhece-pen-usb", "disco-cheio"]
+  },
+  {
+    "id": "recuperar-espaco-sistema",
+    "slug": "como-recuperar-espaco-sistema",
+    "categoryId": "sistemas-operativos",
+    "categoryName": "Sistemas Operativos",
+    "title": "Como recuperar espaço no sistema",
+    "shortDescription": "Como usar o Sensor de Armazenamento e a Limpeza de Disco para eliminar ficheiros de instalações antigas do Windows.",
+    "description": "Mesmo quando o utilizador apaga documentos pessoais, o próprio sistema Windows acumula ficheiros de actualizações antigas (como a pasta Windows.old), caches de sistema e ficheiros temporários que podem ocupar dezenas de gigabytes.",
+    "illustrationKey": "sistemas-operativos",
+    "causes": [
+      "Pasta `Windows.old` mantida após uma actualização grande de versão.",
+      "Cache acumulada do Windows Update.",
+      "Reciclagem e ficheiros temporários sem limpeza periódica."
+    ],
+    "symptoms": [
+      "Pouco espaço livre apesar de ter poucos documentos e fotos no PC."
+    ],
+    "recommendedSolutions": [
+      "Executar a ferramenta oficial 'Limpeza de Disco' incluindo 'Limpar ficheiros de sistema'.",
+      "Activar o Sensor de Armazenamento."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Executar a Limpeza de Disco para ficheiros de sistema",
+        "whereToClick": "Clique em Iniciar, escreva 'Limpeza do Disco' e abra a aplicação.",
+        "whatToLookFor": "A unidade `(C:)` seleccionada e o botão 'Limpar ficheiros de sistema' em baixo à esquerda.",
+        "whatToSelect": "Clique em 'Limpar ficheiros de sistema' e aguarde alguns segundos enquanto calcula o espaço.",
+        "nextAction": "Marque 'Limpeza do Windows Update', 'Instalação(ões) anterior(es) do Windows' (se estiver certo de que não quer voltar à versão anterior) e 'Ficheiros temporários', depois clique em 'OK' > 'Eliminar ficheiros'.",
+        "expectedResult": "Recupera frequentemente entre 5 GB e 25 GB de espaço ocupado pelo sistema."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Configurar o Sensor de Armazenamento automático",
+        "whereToClick": "Abra 'Definições' > 'Sistema' > 'Armazenamento'.",
+        "whatToLookFor": "O interruptor 'Sensor de Armazenamento'.",
+        "whatToSelect": "Active-o para que o Windows limpe automaticamente ficheiros temporários de sistema quando o espaço ficar reduzido.",
+        "nextAction": "Reinicie o computador após grandes limpezas de Windows Update.",
+        "expectedResult": "Previne que o sistema volte a ficar sem espaço por acumulação de cache."
+      }
+    ],
+    "safetyWarnings": [
+      "Se eliminar 'Instalações anteriores do Windows (Windows.old)', não poderá voltar facilmente para a versão anterior do Windows através das definições de recuperação."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 a 20 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Limpeza do disco no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["recuperar espaço", "limpeza disco", "windows.old", "sensor armazenamento"],
+    "relatedIds": ["disco-cheio", "como-actualizar-windows", "computador-muito-lento"]
+  },
+  {
+    "id": "resolver-erros-actualizacao",
+    "slug": "como-resolver-erros-actualizacao",
+    "categoryId": "sistemas-operativos",
+    "categoryName": "Sistemas Operativos",
+    "title": "Como resolver erros de actualização",
+    "shortDescription": "O que fazer quando o Windows Update falha ao transferir, pára numa percentagem ou apresenta códigos de erro.",
+    "description": "Erros no Windows Update acontecem quando o disco fica sem espaço a meio do processo, a ligação à Internet cai, ou a cache de ficheiros de actualização fica corrompida.",
+    "illustrationKey": "sistemas-operativos",
+    "causes": [
+      "Espaço insuficiente no disco principal.",
+      "Cache do Windows Update corrompida.",
+      "Data e hora incorrectas ou interferência de antivírus de terceiros.",
+      "Ligação instável durante a transferência."
+    ],
+    "symptoms": [
+      "Mensagem 'Encontrámos alguns problemas ao instalar actualizações' ou códigos como `0x80070002` / `0x800f081f`.",
+      "A instalação reverte as alterações ao reiniciar."
+    ],
+    "recommendedSolutions": [
+      "Executar a Resolução de Problemas do Windows Update.",
+      "Libertar pelo menos 15 GB de espaço e desligar periféricos USB.",
+      "Executar a reparação SFC / DISM se o erro persistir."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Executar a Resolução de Problemas do Windows Update",
+        "whereToClick": "Abra 'Definições' > 'Sistema' > 'Resolução de problemas' > 'Outras resoluções de problemas' (no Windows 10: 'Actualização e Segurança' > 'Resolução de problemas').",
+        "whatToLookFor": "O item 'Windows Update' na lista.",
+        "whatToSelect": "Clique no botão 'Executar' junto a 'Windows Update'.",
+        "nextAction": "Aguarde o diagnóstico automático, aplique as correcções sugeridas e reinicie o computador.",
+        "expectedResult": "Reinicia serviços do Windows Update e limpa ficheiros pendentes corrompidos."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Garantir espaço e verificar integridade do sistema",
+        "whereToClick": "Confirme no Explorador de Ficheiros se o disco C: tem pelo menos 15 GB livres e desligue pens USB ou impressoras ligadas.",
+        "whatToLookFor": "A janela 'Linha de Comandos' executada como administrador.",
+        "whatToSelect": "Execute `sfc /scannow` e depois volte a 'Definições' > 'Windows Update' > 'Repetir'.",
+        "nextAction": "Se ainda falhar após isto, desligue temporariamente VPNs ou tente noutra ligação Wi-Fi estável.",
+        "expectedResult": "Permite concluir a instalação das actualizações sem bloqueios."
+      }
+    ],
+    "safetyWarnings": [
+      "Nunca force o encerramento do PC se a actualização estiver a avançar lentamente; por vezes pode permanecer numa percentagem durante 20 a 30 minutos."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "15 a 30 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Resolver problemas de actualização do Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["erro actualização", "windows update", "0x800", "não actualiza"],
+    "relatedIds": ["como-actualizar-windows", "recuperar-espaco-sistema", "ecra-azul"]
+  },
+  {
+    "id": "programa-nao-abre",
+    "slug": "programa-nao-abre",
+    "categoryId": "programas-aplicacoes",
+    "categoryName": "Programas e Aplicações",
+    "title": "O programa não abre",
+    "shortDescription": "Como resolver quando clica duas vezes num programa e nada acontece no ecrã.",
+    "description": "Quando um programa não abre ao clicar no ícone, pode já estar preso em segundo plano sem janela visível, ter ficheiros da aplicação corrompidos ou precisar de privilégios de administrador para iniciar.",
+    "illustrationKey": "programas-aplicacoes",
+    "causes": [
+      "Um processo anterior do mesmo programa ficou preso em segundo plano.",
+      "Atalho partido após o programa ter sido movido ou desinstalado parcialmente.",
+      "Falta de permissões ou componente necessário (como Visual C++ Redistributable).",
+      "Bloqueio preventivo do antivírus."
+    ],
+    "symptoms": [
+      "O cursor mostra uma pequena roda a rodar por 1 segundo e nada abre.",
+      "Não surge nenhuma janela nem mensagem de erro."
+    ],
+    "recommendedSolutions": [
+      "Terminar instâncias presas do programa no Gestor de Tarefas.",
+      "Testar executar como administrador ou reparar a aplicação nas Definições.",
+      "Reiniciar o computador ou reinstalar pelo instalador oficial."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Encerrar processos presos no Gestor de Tarefas",
+        "whereToClick": "Prima Ctrl + Shift + Esc para abrir o Gestor de Tarefas.",
+        "whatToLookFor": "O nome do programa que está a tentar abrir na lista de processos (incluindo em 'Processos em segundo plano').",
+        "whatToSelect": "Se o encontrar listado, clique sobre ele e seleccione 'Terminar tarefa'.",
+        "nextAction": "Tente abrir novamente o programa a partir do menu Iniciar (e não apenas do atalho antigo no ambiente de trabalho).",
+        "expectedResult": "O programa inicia normalmente ao limpar o processo anterior bloqueado."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Reparar ou reiniciar o programa nas Definições",
+        "whereToClick": "Abra 'Definições' > 'Aplicações' > 'Aplicações instaladas'.",
+        "whatToLookFor": "O nome do programa na lista e o menu de três pontos (`...`) à direita.",
+        "whatToSelect": "Clique nos três pontos > 'Opções avançadas' (quando disponível, ex. apps Microsoft Store) ou 'Modificar' > 'Reparar'.",
+        "nextAction": "Se não existir opção de reparação e o problema continuar após reiniciar o PC, descarregue a versão mais recente do site oficial e reinstale por cima.",
+        "expectedResult": "Substitui ficheiros em falta do programa sem apagar os seus documentos."
+      }
+    ],
+    "safetyWarnings": [
+      "Não execute ficheiros desconhecidos como administrador; faça-o apenas com software legítimo e conhecido."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Reparar aplicações e programas no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["programa não abre", "não inicia", "atalho", "executar", "aplicação"],
+    "relatedIds": ["programa-deixou-responder", "programa-apresenta-erros", "nao-consigo-instalar-programas"],
+    "isFrequent": true
+  },
+  {
+    "id": "programa-apresenta-erros",
+    "slug": "aplicacao-apresenta-erros",
+    "categoryId": "programas-aplicacoes",
+    "categoryName": "Programas e Aplicações",
+    "title": "A aplicação apresenta erros",
+    "shortDescription": "Como interpretar mensagens de erro comuns (ficheiro DLL em falta, incompatibilidade) e reparar o programa.",
+    "description": "Mensagens de erro ao abrir ou usar uma aplicação indicam frequentemente ficheiros de apoio (DLL) em falta, conflito de versão com o sistema operativo ou ficheiros de configuração do programa corrompidos.",
+    "illustrationKey": "programas-aplicacoes",
+    "causes": [
+      "Ficheiros de biblioteca (ex.: VCRUNTIME140.dll) em falta.",
+      "Actualização do programa interrompida a meio.",
+      "Programa antigo incompatível com a versão actual do Windows."
+    ],
+    "symptoms": [
+      "Janela pop-up com código de erro ou aviso 'O programa não pode iniciar porque falta um ficheiro'.",
+      "Erro repetido ao abrir determinadas funções da app."
+    ],
+    "recommendedSolutions": [
+      "Anotar a mensagem exacta e actualizar a aplicação.",
+      "Utilizar a função 'Reparar' ou 'Repor' nas Definições do Windows.",
+      "Testar o Modo de Compatibilidade caso seja software antigo."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Usar a ferramenta Reparar / Repor da aplicação",
+        "whereToClick": "Abra 'Definições' > 'Aplicações' > 'Aplicações instaladas'.",
+        "whatToLookFor": "A aplicação que apresenta o erro.",
+        "whatToSelect": "Clique nos três pontos à direita > 'Opções avançadas' > clique primeiro em 'Reparar'.",
+        "nextAction": "Se o erro persistir e a aplicação não guardar ficheiros locais críticos, pode usar 'Repor' (limpa definições da app) ou reinstalar pelo instalador oficial.",
+        "expectedResult": "Reconstitui ficheiros corrompidos da aplicação."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Resolver erros de programas antigos com Compatibilidade",
+        "whereToClick": "Clique com o botão direito no ícone do programa > 'Propriedades'.",
+        "whatToLookFor": "O separador 'Compatibilidade'.",
+        "whatToSelect": "Clique em 'Executar resolução de problemas de compatibilidade' ou marque 'Executar este programa em modo de compatibilidade para:' escolhendo Windows 8/7.",
+        "nextAction": "Clique em 'Aplicar' e 'OK' e volte a abrir o programa.",
+        "expectedResult": "Permite que programas antigos funcionem correctamente em versões actuais do Windows."
+      }
+    ],
+    "safetyWarnings": [
+      "NUNCA descarregue ficheiros `.dll` isolados de sites aleatórios da Internet para colar no Windows; podem conter vírus. Reinstale sempre o pacote oficial do programa."
+    ],
+    "difficulty": "Médio",
+    "estimatedTime": "10 a 15 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Tornar aplicações ou programas mais antigos compatíveis",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["erros", "dll", "aplicação", "compatibilidade", "reparar"],
+    "relatedIds": ["programa-nao-abre", "nao-consigo-actualizar-programa", "aplicacoes-fecham-sozinhas"]
+  },
+  {
+    "id": "nao-consigo-actualizar-programa",
+    "slug": "nao-consigo-actualizar-programa",
+    "categoryId": "programas-aplicacoes",
+    "categoryName": "Programas e Aplicações",
+    "title": "Não consigo actualizar um programa",
+    "shortDescription": "Porque as actualizações de aplicações falham e como concluir a actualização de forma limpa.",
+    "description": "Quando um programa ou aplicação da loja recusa actualizar, o motivo mais comum é o próprio programa ainda estar aberto em segundo plano a bloquear a substituição dos ficheiros, falta de espaço no disco ou erro na cache da Microsoft Store.",
+    "illustrationKey": "programas-aplicacoes",
+    "causes": [
+      "O programa encontra-se aberto (mesmo minimizado junto ao relógio).",
+      "Cache da Microsoft Store bloqueada.",
+      "Falta de espaço livre no disco ou falha momentânea de Internet."
+    ],
+    "symptoms": [
+      "Aviso 'Feche a aplicação antes de continuar a actualização'.",
+      "A barra de transferência na Microsoft Store não avança."
+    ],
+    "recommendedSolutions": [
+      "Fechar completamente o programa (inclusive na área de notificação e Gestor de Tarefas).",
+      "Limpar a cache da Microsoft Store com o comando `wsreset`.",
+      "Descarregar a versão mais recente directamente do site oficial."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Fechar completamente o programa em execução",
+        "whereToClick": "Verifique a pequena seta para cima junto ao relógio (área de notificação) no canto inferior direito.",
+        "whatToLookFor": "O ícone do programa que está a tentar actualizar.",
+        "whatToSelect": "Clique com o botão direito nesse ícone e seleccione 'Sair' ou 'Fechar'. Confirme no Gestor de Tarefas (Ctrl + Shift + Esc) que não ficou nenhum processo aberto.",
+        "nextAction": "Execute novamente a actualização.",
+        "expectedResult": "Liberta os ficheiros do programa para serem substituídos pela nova versão."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Reiniciar a cache da Microsoft Store (se a app for da Store)",
+        "whereToClick": "Prima Win + R no teclado.",
+        "whatToLookFor": "A caixa 'Executar'.",
+        "whatToSelect": "Escreva `wsreset.exe` e prima Enter.",
+        "nextAction": "Aguarde cerca de 15 segundos até a Microsoft Store abrir automaticamente de novo e tente actualizar a aplicação.",
+        "expectedResult": "Limpa transferências presas e conclui a actualização da loja."
+      }
+    ],
+    "safetyWarnings": [
+      "Guarde o trabalho que tinha aberto no programa antes de encerrar os processos para actualizar."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "5 a 10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas com aplicações da Microsoft Store",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["actualizar programa", "microsoft store", "wsreset", "versão antiga"],
+    "relatedIds": ["nao-consigo-instalar-programas", "programa-apresenta-erros"]
+  },
+  {
+    "id": "programa-deixou-responder",
+    "slug": "programa-deixou-responder",
+    "categoryId": "programas-aplicacoes",
+    "categoryName": "Programas e Aplicações",
+    "title": "O programa deixou de responder",
+    "shortDescription": "Como fechar apenas o programa bloqueado sem desligar o computador inteiro nem perder outros trabalhos abertos.",
+    "description": "Quando uma janela fica esbranquiçada com a indicação '(Não responde)', o programa entrou num bloqueio ao aguardar memória, ficheiro pesado ou resposta de rede. Em vez de desligar o PC no botão, pode encerrar apenas essa janela de forma segura.",
+    "illustrationKey": "programas-aplicacoes",
+    "causes": [
+      "Abertura de um ficheiro muito grande ou tarefa pesada que sobrecarregou o programa.",
+      "Falta temporária de memória RAM disponível.",
+      "Extensão ou suplemento com erro dentro do programa (ex.: no navegador ou Office)."
+    ],
+    "symptoms": [
+      "A barra de título da janela apresenta '(Não responde)'.",
+      "Clicar dentro da janela não tem efeito."
+    ],
+    "recommendedSolutions": [
+      "Aguardar 30 a 60 segundos caso o programa esteja apenas a processar um ficheiro pesado.",
+      "Encerrar exclusivamente o programa bloqueado pelo Gestor de Tarefas.",
+      "Verificar actualizações do programa e espaço em memória."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Aguardar brevemente antes de forçar o fecho",
+        "whereToClick": "Não clique repetidamente na janela bloqueada.",
+        "whatToLookFor": "A luz de actividade do disco ou se o programa recupera ao fim de 30 segundos.",
+        "whatToSelect": "Se estiver a guardar um documento importante, aguarde cerca de 1 minuto antes de encerrar.",
+        "nextAction": "Se continuar totalmente bloqueado, avance para o Gestor de Tarefas.",
+        "expectedResult": "Evita perder documentos caso o programa estivesse apenas a concluir uma gravação pesada."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Terminar apenas a tarefa bloqueada no Gestor de Tarefas",
+        "whereToClick": "Prima Ctrl + Shift + Esc para abrir o Gestor de Tarefas.",
+        "whatToLookFor": "Em 'Aplicações', o programa marcado como 'Não responde'.",
+        "whatToSelect": "Clique uma vez sobre esse programa e clique no botão 'Terminar tarefa' no canto inferior direito (ou no topo no Windows 11).",
+        "nextAction": "Volte a abrir o programa e verifique se ele oferece recuperação automática de ficheiros.",
+        "expectedResult": "Fecha apenas a aplicação bloqueada, mantendo todos os outros programas abertos intactos."
+      }
+    ],
+    "safetyWarnings": [
+      "Evite desligar o computador segurando o botão físico de energia quando apenas um programa trava, pois isso pode causar perda de dados noutros programas e erros no disco."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "5 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Utilizar o Gestor de Tarefas para fechar aplicações bloqueadas",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["não responde", "bloqueou", "congelou", "gestor de tarefas", "terminar tarefa"],
+    "relatedIds": ["programa-nao-abre", "computador-muito-lento"]
+  },
+  {
+    "id": "como-desinstalar-programa",
+    "slug": "como-desinstalar-correctamente-programa",
+    "categoryId": "programas-aplicacoes",
+    "categoryName": "Programas e Aplicações",
+    "title": "Como desinstalar correctamente um programa",
+    "shortDescription": "Porque nunca deve apenas apagar a pasta ou o ícone do programa e como fazer a desinstalação limpa oficial.",
+    "description": "Apagar apenas o ícone no ambiente de trabalho ou eliminar manualmente a pasta de um programa deixa entradas inválidas no registo e serviços em execução. Utilizar o desinstalador oficial do Windows garante uma remoção limpa e segura.",
+    "illustrationKey": "programas-aplicacoes",
+    "causes": [
+      "Necessidade de libertar espaço, remover programas indesejados ou resolver falhas antes de reinstalar."
+    ],
+    "symptoms": [
+      "O ícone desapareceu do ambiente de trabalho mas o programa continua a abrir ou a ocupar espaço."
+    ],
+    "recommendedSolutions": [
+      "Desinstalar através das Definições do Windows ('Aplicações instaladas').",
+      "Seguir o assistente próprio do programa até concluir e reiniciar se pedido."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Fechar o programa antes de iniciar a remoção",
+        "whereToClick": "Feche todas as janelas do programa que pretende remover.",
+        "whatToLookFor": "Ícones do programa na área de notificação junto ao relógio.",
+        "whatToSelect": "Clique com o botão direito e escolha 'Sair' para que não existam ficheiros em uso.",
+        "nextAction": "Abra as Definições do Windows.",
+        "expectedResult": "Permite uma remoção completa sem avisos de 'ficheiro em utilização'."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Remover através de Aplicações Instaladas",
+        "whereToClick": "Abra 'Definições' > 'Aplicações' > 'Aplicações instaladas' (no Windows 10: 'Aplicações e funcionalidades').",
+        "whatToLookFor": "O nome exacto do programa na lista (pode usar a caixa de pesquisa no topo da lista).",
+        "whatToSelect": "Clique nos três pontos à direita do programa (ou sobre o nome no Windows 10) e escolha 'Desinstalar'.",
+        "nextAction": "Confirme 'Sim' se surgir pedido de administrador e siga o assistente até ao fim. Nunca interrompa a barra de progresso.",
+        "expectedResult": "O programa, os seus atalhos e os seus serviços são removidos correctamente e o espaço é libertado."
+      }
+    ],
+    "safetyWarnings": [
+      "Não desinstale itens cujo nome contenha 'Microsoft Visual C++', 'Driver' ou o nome da placa de som/rede/vídeo, pois outros programas dependem deles para funcionar."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "5 a 10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Desinstalar ou remover aplicações e programas no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["desinstalar", "remover programa", "apagar aplicação", "libertar espaço"],
+    "relatedIds": ["disco-cheio", "como-instalar-com-seguranca"]
+  },
+  {
+    "id": "como-instalar-com-seguranca",
+    "slug": "como-instalar-programas-com-seguranca",
+    "categoryId": "programas-aplicacoes",
+    "categoryName": "Programas e Aplicações",
+    "title": "Como instalar programas com segurança",
+    "shortDescription": "Boas práticas para descarregar software legítimo, evitar anúncios enganosos e recusar barras extras durante a instalação.",
+    "description": "Muitos problemas de lentidão e vírus têm origem na instalação de programas descarregados de sites não oficiais ou na aceitação rápida de ecrãs 'Seguinte' que incluem software publicitário escondido.",
+    "illustrationKey": "programas-aplicacoes",
+    "causes": [
+      "Cliques em botões 'Download' falsos que são anúncios.",
+      "Instalação de pacotes piratas ou modificados.",
+      "Aceitação automática de software adicional indesejado durante o assistente."
+    ],
+    "symptoms": [
+      "Aparecem novos ícones, extensões ou alterações na página inicial do navegador após instalar um programa."
+    ],
+    "recommendedSolutions": [
+      "Dar prioridade à Microsoft Store ou ao site oficial directo do programador.",
+      "Verificar a extensão do ficheiro e ler cada ecrã do assistente antes de clicar em 'Seguinte'.",
+      "Manter o Microsoft Defender e SmartScreen activos."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Obter o instalador apenas em fontes oficiais",
+        "whereToClick": "Procure primeiro o programa na 'Microsoft Store' instalada no Windows.",
+        "whatToLookFor": "Se não estiver na loja oficial, pesquise o site oficial do criador do programa (verificando cuidadosamente o endereço web na barra do navegador).",
+        "whatToSelect": "Evite sites agregadores cheios de grandes botões verdes 'Download Now' que correspondem a publicidade.",
+        "nextAction": "Confirme que o ficheiro descarregado tem um nome coerente e extensão normal (`.exe` ou `.msi`).",
+        "expectedResult": "Garante que o ficheiro de instalação é original e livre de modificações."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Ler atentamente cada passo do assistente de instalação",
+        "whereToClick": "Execute o instalador descarregado.",
+        "whatToLookFor": "Caixas já marcadas por defeito a propor 'Instalar também outro programa', 'Definir motor de pesquisa' ou 'Oferta opcional'.",
+        "whatToSelect": "Escolha sempre 'Instalação personalizada' quando existir, e clique em 'Recusar' ou desmarque quaisquer programas extra que não pediu.",
+        "nextAction": "Se o Windows Defender SmartScreen bloquear o ficheiro com alerta de risco desconhecido, cancele e não force a execução.",
+        "expectedResult": "Instala exclusivamente o programa que deseja, mantendo o computador limpo e seguro."
+      }
+    ],
+    "safetyWarnings": [
+      "Nunca desactive o seu antivírus para instalar um programa ou activador encontrado na Internet.",
+      "Desconfie sempre de versões 'crackeadas' ou 'pro grátis', pois são a principal porta de entrada de roubo de contas e ransomware."
+    ],
+    "difficulty": "Fácil",
+    "estimatedTime": "5 a 10 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "sources": [
+      {
+        "name": "Microsoft Support — Proteger o PC contra aplicações potencialmente indesejadas",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ],
+    "keywords": ["instalar com segurança", "vírus", "smartscreen", "download seguro", "adware"],
+    "relatedIds": ["nao-consigo-instalar-programas", "como-desinstalar-programa"]
+  }
+]

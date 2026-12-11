@@ -1,0 +1,599 @@
+[
+  {
+    "id": "vip-diagnostico-avancado-pc",
+    "slug": "diagnostico-avancado-computadores",
+    "title": "Diagnóstico avançado de computadores",
+    "topic": "Diagnóstico de Sistema",
+    "shortDescription": "Metodologia estruturada para identificar gargalos de CPU, RAM, disco e falhas no registo de eventos do Windows.",
+    "description": "Este guia explica como realizar um diagnóstico técnico completo num computador com falhas intermitentes ou lentidão persistente, utilizando ferramentas nativas do Windows como o Monitor de Recursos, o Visualizador de Eventos e o Monitor de Fiabilidade, sem recorrer a programas externos duvidosos.",
+    "difficulty": "Avançado",
+    "estimatedTime": "25 a 35 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Acesso a uma conta de administrador no Windows.",
+      "Ligação à corrente eléctrica se estiver a utilizar um portátil."
+    ],
+    "diagnosticChecklist": [
+      "Verificar picos contínuos de utilização do disco a 100% ou CPU acima de 90%.",
+      "Consultar erros críticos nas últimas 48 horas no Monitor de Fiabilidade.",
+      "Confirmar se existem falhas de leitura no armazenamento ou reinícios inesperados."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Analisar o histórico de falhas no Monitor de Fiabilidade",
+        "whereToClick": "Clique na barra de pesquisa do menu Iniciar do Windows.",
+        "whatToLookFor": "O resultado com o nome 'Ver histórico de fiabilidade' (ou digite perfmon /rel).",
+        "whatToSelect": "Clique em 'Ver histórico de fiabilidade' para abrir o gráfico cronológico.",
+        "nextAction": "Observe os ícones vermelhos com um X nas datas mais recentes e clique num dia com erro para ler os detalhes técnicos na parte inferior.",
+        "expectedResult": "Identifica exactamente que aplicação, controlador ou serviço do sistema provocou bloqueios ou encerramentos inesperados."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Inspeccionar gargalos em tempo real no Monitor de Recursos",
+        "whereToClick": "Prima Ctrl + Shift + Esc para abrir o Gestor de Tarefas e clique no separador 'Desempenho'.",
+        "whatToLookFor": "A ligação 'Abrir Monitor de Recursos' na parte inferior (ou menu de três pontos no Windows 11).",
+        "whatToSelect": "Abra o Monitor de Recursos e seleccione os separadores 'CPU', 'Memória' e 'Disco'.",
+        "nextAction": "Ordene a coluna 'Total (B/seg)' no separador Disco e 'Falhas Graves/seg' em Memória para detectar processos que estejam a saturar o armazenamento.",
+        "expectedResult": "Descobre o processo exacto responsável por travamentos ou leitura excessiva do disco."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Consultar erros críticos no Visualizador de Eventos",
+        "whereToClick": "Clique com o botão direito do rato no botão Iniciar.",
+        "whatToLookFor": "A opção 'Visualizador de Eventos' na lista rápida.",
+        "whatToSelect": "Expanda 'Registos do Windows' no painel esquerdo e seleccione 'Sistema'.",
+        "nextAction": "No painel direito, clique em 'Filtrar Registo Actual...' e marque apenas 'Crítico' e 'Erro'. Leia os códigos de origem mais recentes (como Kernel-Power ou Disk).",
+        "expectedResult": "Obtém um registo técnico preciso para distinguir falhas de energia, disco ou controladores."
+      }
+    ],
+    "safetyWarnings": [
+      "Não desactive serviços essenciais da Microsoft sem confirmar a sua função no sistema.",
+      "Se o Visualizador de Eventos mostrar erros repetidos de 'Disk' ou 'nvme', faça imediatamente uma cópia de segurança dos seus ficheiros importantes."
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support — Ferramentas de diagnóstico e desempenho do Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Dell Support — Guia de resolução de problemas e diagnóstico de PC",
+        "url": "https://www.dell.com/support/home/pt-pt"
+      }
+    ]
+  },
+  {
+    "id": "vip-manutencao-preventiva",
+    "slug": "manutencao-preventiva",
+    "title": "Manutenção preventiva",
+    "topic": "Conservação e Prevenção",
+    "shortDescription": "Rotina mensal de software e cuidados físicos para prolongar a vida útil do computador e evitar avarias.",
+    "description": "A manutenção preventiva reduz drasticamente falhas súbitas de hardware, sobreaquecimento e degradação de desempenho. Este guia detalha a rotina recomendada de verificação de armazenamento, actualizações, limpeza física externa segura e revisão de cópias de segurança.",
+    "difficulty": "Intermédio",
+    "estimatedTime": "20 a 30 minutos",
+    "appliesTo": "Computadores portáteis e de secretária (Windows 10/11)",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Pano de microfibra seco e lata de ar comprimido (para limpeza externa das saídas de ar).",
+      "Pelo menos 15% de espaço livre no disco principal."
+    ],
+    "diagnosticChecklist": [
+      "Verificar o estado de saúde do SSD/HDD e o espaço livre.",
+      "Confirmar que as aberturas de ventilação não estão obstruídas por pó.",
+      "Rever a data da última cópia de segurança."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Activar o Sensor de Armazenamento automático",
+        "whereToClick": "Abra o menu Iniciar e clique em 'Definições' (ícone de roda dentada).",
+        "whatToLookFor": "A secção 'Sistema' e, dentro dela, a opção 'Armazenamento'.",
+        "whatToSelect": "Active o interruptor 'Sensor de Armazenamento' e clique sobre ele para configurar a frequência.",
+        "nextAction": "Defina a limpeza automática de ficheiros temporários para 'Todos os meses' e seleccione a eliminação de ficheiros da Reciclagem com mais de 30 dias.",
+        "expectedResult": "O Windows passa a remover ficheiros temporários acumulados antes de o disco ficar saturado."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Verificar a integridade dos ficheiros do sistema",
+        "whereToClick": "Clique na pesquisa do Windows, escreva 'cmd'.",
+        "whatToLookFor": "A aplicação 'Linha de Comandos'.",
+        "whatToSelect": "Clique com o botão direito e escolha 'Executar como administrador'.",
+        "nextAction": "Escreva `sfc /scannow` e prima Enter. Aguarde até a verificação atingir 100% sem fechar a janela.",
+        "expectedResult": "O Verificador de Ficheiros de Sistema detecta e repara automaticamente ficheiros protegidos do Windows corrompidos."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Limpeza física segura das entradas e saídas de ventilação",
+        "whereToClick": "Desligue completamente o computador e retire o cabo de alimentação da tomada.",
+        "whatToLookFor": "As grelhas laterais ou inferiores do portátil, ou as ventoinhas externas da torre.",
+        "whatToSelect": "Utilize um pano de microfibra seco para limpar a carcaça e jactos curtos de ar comprimido na posição vertical.",
+        "nextAction": "Nunca insira objectos metálicos ou use aspiradores domésticos directamente sobre circuitos internos devido à electricidade estática.",
+        "expectedResult": "Melhora a circulação de ar e previne o sobreaquecimento durante tarefas exigentes."
+      }
+    ],
+    "safetyWarnings": [
+      "Desligue sempre o equipamento da corrente eléctrica e aguarde que arrefeça antes de limpar as grelhas de ventilação.",
+      "Não utilize álcool comum ou líquidos directamente sobre o ecrã ou teclado."
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support — Utilizar o Verificador de Ficheiros de Sistema no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "HP Support — Recomendações de limpeza e manutenção de portáteis",
+        "url": "https://support.hp.com/"
+      }
+    ]
+  },
+  {
+    "id": "vip-manutencao-correctiva",
+    "slug": "manutencao-correctiva",
+    "title": "Manutenção correctiva",
+    "topic": "Reparação de Falhas",
+    "shortDescription": "Intervenções práticas para corrigir corrupção da imagem do Windows, erros de disco e controladores instáveis.",
+    "description": "Quando o sistema já apresenta erros graves — como actualizações falhadas, serviços que não arrancam ou ficheiros corrompidos — é necessário aplicar manutenção correctiva através da ferramenta DISM e da reposição controlada de componentes.",
+    "difficulty": "Avançado",
+    "estimatedTime": "30 a 45 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Ligação estável à Internet para descarregar ficheiros de reparação do Windows Update.",
+      "Cópia de segurança prévia dos documentos pessoais."
+    ],
+    "diagnosticChecklist": [
+      "Confirmar se o comando `sfc /scannow` reportou erros que não conseguiu reparar.",
+      "Verificar se há espaço livre superior a 10 GB na unidade C:."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Reparar a imagem do sistema com o DISM",
+        "whereToClick": "Clique em Iniciar, escreva 'PowerShell' ou 'cmd'.",
+        "whatToLookFor": "A opção 'Executar como administrador'.",
+        "whatToSelect": "Aceite o pedido de controlo de conta de utilizador (Sim).",
+        "nextAction": "Execute o comando `DISM /Online /Cleanup-Image /RestoreHealth` e prima Enter. Aguarde entre 10 e 20 minutos pela conclusão.",
+        "expectedResult": "A imagem de componentes do Windows é restaurada a partir de ficheiros íntegros do Windows Update."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Reexecutar a verificação de ficheiros do sistema",
+        "whereToClick": "Na mesma janela de linha de comandos com privilégios de administrador.",
+        "whatToLookFor": "O cursor pronto após a mensagem de operação concluída com êxito do DISM.",
+        "whatToSelect": "Escreva novamente `sfc /scannow` e prima Enter.",
+        "nextAction": "Quando terminar, reinicie o computador para aplicar eventuais substituições de ficheiros pendentes.",
+        "expectedResult": "Corrige inconsistências residuais em DLLs e ficheiros de arranque do Windows."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Verificar a integridade lógica do sistema de ficheiros",
+        "whereToClick": "Abra novamente a Linha de Comandos como administrador.",
+        "whatToLookFor": "A letra da unidade do sistema (normalmente C:).",
+        "whatToSelect": "Escreva `chkdsk C: /scan` para análise sem desmontar a unidade.",
+        "nextAction": "Se forem detectados erros que exijam correcção no arranque, execute `chkdsk C: /f` e confirme com `S` para agendar no próximo reinício.",
+        "expectedResult": "Repara índices de ficheiros corrompidos após cortes de energia ou bloqueios forçados."
+      }
+    ],
+    "safetyWarnings": [
+      "Não interrompa nem desligue o computador durante a execução do `chkdsk` no arranque, pois isso pode agravar a corrupção do sistema de ficheiros.",
+      "Faça cópia de segurança dos dados críticos antes de executar reparações de disco."
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support — Utilizar o Verificador de Ficheiros de Sistema e DISM",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ]
+  },
+  {
+    "id": "vip-resolucao-avancada-windows",
+    "slug": "resolucao-avancada-windows",
+    "title": "Resolução avançada de problemas do Windows",
+    "topic": "Sistema Operativo",
+    "shortDescription": "Utilização do Arranque Limpo, Modo de Segurança e ambiente WinRE para isolar conflitos profundos.",
+    "description": "Quando o Windows bloqueia imediatamente após iniciar sessão ou entra em ciclo de erro, o arranque limpo e o Ambiente de Recuperação do Windows (WinRE) permitem isolar se a falha pertence a um serviço de terceiros, a um controlador ou ao próprio núcleo do sistema.",
+    "difficulty": "Avançado",
+    "estimatedTime": "20 a 40 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Conhecer a palavra-passe da conta Microsoft ou conta local (o PIN pode não funcionar no Modo de Segurança)."
+    ],
+    "diagnosticChecklist": [
+      "Testar se o problema desaparece em Modo de Segurança.",
+      "Isolar serviços não-Microsoft através do utilitário msconfig."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Aceder ao Ambiente de Recuperação (WinRE)",
+        "whereToClick": "Abra 'Definições' > 'Sistema' > 'Recuperação' (ou no ecrã de início de sessão mantenha a tecla Shift premida enquanto clica em Reiniciar).",
+        "whatToLookFor": "A secção 'Arranque avançado'.",
+        "whatToSelect": "Clique em 'Reiniciar agora'.",
+        "nextAction": "Após o reinício, no ecrã azul 'Escolher uma opção', clique em 'Resolução de problemas' > 'Opções avançadas'.",
+        "expectedResult": "Obtém acesso às ferramentas de reparação offline: Reparação do Arranque, Restauro do Sistema e Definições de Arranque."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Executar um Arranque Limpo para isolar conflitos de software",
+        "whereToClick": "Prima Win + R, escreva `msconfig` e prima Enter.",
+        "whatToLookFor": "O separador 'Serviços' na janela Configuração do Sistema.",
+        "whatToSelect": "Marque obrigatoriamente a caixa 'Ocultar todos os serviços Microsoft' e depois clique em 'Desactivar tudo'.",
+        "nextAction": "Aceda ao separador 'Arranque' > 'Abrir Gestor de Tarefas', desactive os itens de arranque e reinicie o PC.",
+        "expectedResult": "O Windows arranca apenas com serviços essenciais, permitindo identificar se o erro era causado por um programa instalado."
+      }
+    ],
+    "safetyWarnings": [
+      "No `msconfig`, marque sempre 'Ocultar todos os serviços Microsoft' antes de clicar em 'Desactivar tudo', para não impedir o sistema de iniciar serviços críticos de autenticação e rede.",
+      "Tenha à mão a chave de recuperação do BitLocker caso a encriptação de unidade esteja activa no seu dispositivo."
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support — Como efectuar um arranque limpo no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Microsoft Support — Iniciar o PC no Modo de Segurança",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ]
+  },
+  {
+    "id": "vip-gestao-discos-particoes",
+    "slug": "gestao-discos-particoes",
+    "title": "Gestão de discos e partições",
+    "topic": "Armazenamento",
+    "shortDescription": "Como reduzir, estender, inicializar e organizar partições com segurança na Gestão de Discos do Windows.",
+    "description": "A má gestão de partições pode deixar espaço não atribuído desperdiçado ou impedir a instalação de actualizações. Este guia ensina a trabalhar com a ferramenta nativa Gestão de Discos sem apagar volumes de dados existentes.",
+    "difficulty": "Avançado",
+    "estimatedTime": "15 a 25 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Cópia de segurança completa de quaisquer ficheiros presentes no disco antes de alterar partições."
+    ],
+    "diagnosticChecklist": [
+      "Identificar a tabela de partições do disco (GPT ou MBR).",
+      "Confirmar que existe espaço não atribuído contíguo à direita da partição que pretende estender."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Abrir a Gestão de Discos e analisar o mapa de partições",
+        "whereToClick": "Clique com o botão direito no ícone do menu Iniciar.",
+        "whatToLookFor": "A opção 'Gestão de Discos' na lista.",
+        "whatToSelect": "Clique em 'Gestão de Discos' para visualizar todas as unidades físicas (Disco 0, Disco 1) e os respectivos volumes.",
+        "nextAction": "Verifique as etiquetas de cada partição (Partição de Sistema EFI, C:, Partição de Recuperação) e nunca elimine partições sem letra ou de sistema.",
+        "expectedResult": "Visualiza a estrutura real de armazenamento do computador."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Reduzir um volume para criar espaço para uma nova partição",
+        "whereToClick": "Clique com o botão direito sobre a partição principal com espaço livre disponível (por exemplo, D: ou C:).",
+        "whatToLookFor": "A opção 'Reduzir Volume...'.",
+        "whatToSelect": "Introduza em megabytes (1 GB = 1024 MB) o tamanho a libertar dentro do limite apresentado pelo sistema e clique em 'Reduzir'.",
+        "nextAction": "Clique com o botão direito no bloco preto 'Não atribuído' criado, escolha 'Novo Volume Simples...', atribua uma letra e formate em NTFS.",
+        "expectedResult": "Cria uma nova partição organizada (ex.: E:) para separar documentos do sistema operativo."
+      }
+    ],
+    "safetyWarnings": [
+      "PERDA DE DADOS: Nunca seleccione 'Eliminar Volume' numa partição com dados, pois todo o conteúdo será apagado imediatamente.",
+      "Nunca apague a 'Partição de Sistema EFI' ou a 'Partição de Recuperação', ou o Windows deixará de arrancar."
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support — Gerir discos rígidos e partições no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ]
+  },
+  {
+    "id": "vip-recuperacao-sistemas",
+    "slug": "recuperacao-sistemas",
+    "title": "Recuperação de sistemas",
+    "topic": "Recuperação e Restauro",
+    "shortDescription": "Como restaurar o sistema usando Pontos de Restauro, Reposição mantendo ficheiros e imagem de recuperação.",
+    "description": "Quando uma actualização ou instalação mal sucedida compromete o funcionamento do sistema, conhecer a ordem certa de recuperação permite recuperar o computador preservando os seus documentos pessoais.",
+    "difficulty": "Avançado",
+    "estimatedTime": "25 a 60 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Disco externo ou unidade secundária caso pretenda copiar ficheiros antes de uma reposição.",
+      "Computador ligado à corrente eléctrica."
+    ],
+    "diagnosticChecklist": [
+      "Verificar primeiro se existe um Ponto de Restauro recente.",
+      "Se não existir, avaliar a opção 'Repor este PC' mantendo os ficheiros pessoais."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Utilizar o Restauro do Sistema para regressar a um estado funcional",
+        "whereToClick": "Clique em Iniciar e pesquise 'Criar um ponto de restauro'.",
+        "whatToLookFor": "O botão 'Restauro do Sistema...' na janela Propriedades do Sistema.",
+        "whatToSelect": "Clique em 'Seguinte', seleccione uma data anterior ao início do problema e clique em 'Procurar programas afectados'.",
+        "nextAction": "Confirme que a lista de programas afectados é aceitável e clique em 'Concluir' para iniciar o restauro.",
+        "expectedResult": "Reverte ficheiros de sistema, controladores e registo do Windows para a data escolhida sem apagar documentos pessoais."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Repor o PC mantendo os ficheiros pessoais",
+        "whereToClick": "Abra 'Definições' > 'Sistema' > 'Recuperação'.",
+        "whatToLookFor": "O botão 'Repor PC' junto a 'Repor este PC'.",
+        "whatToSelect": "Escolha obrigatoriamente 'Manter os meus ficheiros' e, no ecrã seguinte, 'Transferência da nuvem' ou 'Reinstalação local'.",
+        "nextAction": "Leia atentamente o resumo de aplicações que serão removidas (os seus documentos são mantidos) e clique em 'Repor'.",
+        "expectedResult": "Reinstala uma cópia limpa do Windows eliminando erros persistentes de configuração e programas problemáticos."
+      }
+    ],
+    "safetyWarnings": [
+      "PERDA DE DADOS: A opção 'Remover tudo' apaga todos os ficheiros, fotografias e aplicações do computador. Mesmo escolhendo 'Manter os meus ficheiros', faça antes uma cópia de segurança em pen USB ou disco externo.",
+      "Os programas instalados manualmente após a compra do PC terão de ser reinstalados após uma reposição."
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support — Opções de recuperação no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ]
+  },
+  {
+    "id": "vip-configuracao-avancada-redes",
+    "slug": "configuracao-avancada-redes",
+    "title": "Configuração avançada de redes",
+    "topic": "Redes e Conectividade",
+    "shortDescription": "Diagnóstico de DNS, renovação de pilha TCP/IP, atribuição de IP estático local e optimização de canais Wi-Fi.",
+    "description": "Muitas falhas que parecem ser do fornecedor de Internet têm origem em DNS lentos, conflitos de endereços IP locais ou interferência nos canais sem fios. Este guia aborda os comandos e ajustes de rede mais eficazes.",
+    "difficulty": "Avançado",
+    "estimatedTime": "15 a 25 minutos",
+    "appliesTo": "Windows 10/11 e Routers domésticos ou de escritório",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Acesso de administrador no PC.",
+      "Credenciais da página de administração do router (normalmente impressas na etiqueta inferior do aparelho)."
+    ],
+    "diagnosticChecklist": [
+      "Testar latência e resolução de nomes com `ping` e `nslookup`.",
+      "Validar se o adaptador recebe IP válido da sub-rede do router."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Repor a pilha TCP/IP e limpar a cache DNS",
+        "whereToClick": "Abra a Linha de Comandos (cmd) como administrador.",
+        "whatToLookFor": "A linha de comando pronta para escrita.",
+        "whatToSelect": "Execute sequencialmente: `ipconfig /flushdns`, `netsh winsock reset` e `netsh int ip reset`.",
+        "nextAction": "Reinicie o computador após concluir os três comandos.",
+        "expectedResult": "Elimina entradas DNS obsoletas e corrige sockets de rede corrompidos que bloqueiam o carregamento de páginas."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Configurar servidores DNS fiáveis nas propriedades da rede",
+        "whereToClick": "Aceda a 'Definições' > 'Rede e Internet' > 'Wi-Fi' (ou 'Ethernet') > 'Propriedades de hardware'.",
+        "whatToLookFor": "O campo 'Atribuição de servidor DNS'.",
+        "whatToSelect": "Clique em 'Editar', mude de Automático (DHCP) para 'Manual' e active IPv4.",
+        "nextAction": "Introduza um servidor DNS reconhecido (por exemplo, Cloudflare `1.1.1.1` / `1.0.0.1` ou Google `8.8.8.8` / `8.8.4.4`), active DNS sobre HTTPS se disponível e guarde.",
+        "expectedResult": "Acelera a resolução de endereços web e evita falhas quando o DNS automático do operador está instável."
+      }
+    ],
+    "safetyWarnings": [
+      "Em redes empresariais com VPN ou servidores internos, consulte o administrador de rede antes de alterar o DNS automático para manual."
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support — Corrigir problemas de ligação de rede no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ]
+  },
+  {
+    "id": "vip-diagnostico-hardware",
+    "slug": "diagnostico-problemas-hardware",
+    "title": "Diagnóstico de problemas de hardware",
+    "topic": "Hardware e Componentes",
+    "shortDescription": "Testes integrados para verificar memória RAM, estado da bateria, saúde do SSD/HDD e temperaturas.",
+    "description": "Antes de substituir peças ou gastar dinheiro em reparações desnecessárias, é fundamental confirmar se uma avaria vem da memória RAM, do disco de armazenamento ou do circuito de alimentação usando ferramentas de diagnóstico oficiais.",
+    "difficulty": "Avançado",
+    "estimatedTime": "25 a 45 minutos",
+    "appliesTo": "Computadores portáteis e de secretária (HP, Dell, Lenovo e Windows)",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Guardar todos os trabalhos abertos, pois o teste de memória RAM exige reinício."
+    ],
+    "diagnosticChecklist": [
+      "Executar o Diagnóstico de Memória do Windows.",
+      "Gerar o relatório oficial de saúde da bateria via `powercfg`.",
+      "Consultar o estado S.M.A.R.T. ou diagnósticos UEFI do fabricante."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Testar a memória RAM com o Diagnóstico de Memória do Windows",
+        "whereToClick": "Clique em Iniciar e pesquise 'Diagnóstico de Memória do Windows'.",
+        "whatToLookFor": "A opção 'Reiniciar agora e procurar problemas (recomendado)'.",
+        "whatToSelect": "Clique nessa opção para reiniciar o PC para o ambiente de teste azul.",
+        "nextAction": "Aguarde pela conclusão das duas passagens de teste. Após o Windows iniciar novamente, abra o Visualizador de Eventos > Registos do Windows > Sistema e procure por 'MemoryDiagnostics-Results'.",
+        "expectedResult": "Confirma se algum módulo de memória RAM apresenta sectores defeituosos responsáveis por ecrãs azuis."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Gerar o relatório oficial de desgaste da bateria",
+        "whereToClick": "Abra a Linha de Comandos (cmd) como administrador.",
+        "whatToLookFor": "A pasta actual na linha de comandos.",
+        "whatToSelect": "Execute `powercfg /batteryreport /output \"C:\\battery-report.html\"`.",
+        "nextAction": "Abra o ficheiro `C:\\battery-report.html` no navegador e compare 'DESIGN CAPACITY' (capacidade original) com 'FULL CHARGE CAPACITY' (capacidade actual).",
+        "expectedResult": "Mostra com exactidão o desgaste real da bateria; se a capacidade actual for inferior a 40% da original, a substituição da bateria é recomendada."
+      }
+    ],
+    "safetyWarnings": [
+      "Nunca abra a carcaça de um portátil em garantia nem toque em componentes internos com o equipamento ligado à corrente ou sem descarregar electricidade estática."
+    ],
+    "sources": [
+      {
+        "name": "HP Support — Testar falhas de hardware (UEFI Diagnostics)",
+        "url": "https://support.hp.com/"
+      },
+      {
+        "name": "Lenovo Support — Diagnóstico de hardware e bateria",
+        "url": "https://support.lenovo.com/"
+      }
+    ]
+  },
+  {
+    "id": "vip-seguranca-informatica",
+    "slug": "seguranca-informatica",
+    "title": "Segurança informática",
+    "topic": "Protecção e Privacidade",
+    "shortDescription": "Reforço da segurança no Windows, verificação offline contra malware e protecção de contas contra phishing.",
+    "description": "Este guia explica como blindar um computador pessoal ou profissional usando os recursos nativos do Segurança do Windows, análise offline contra ameaças persistentes e boas práticas de autenticação em dois passos.",
+    "difficulty": "Intermédio",
+    "estimatedTime": "20 a 30 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Guardar todos os ficheiros abertos antes de iniciar a análise offline do Microsoft Defender."
+    ],
+    "diagnosticChecklist": [
+      "Confirmar se a protecção em tempo real e a firewall estão activas.",
+      "Executar análise offline se houver suspeita de software malicioso oculto."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Executar a Análise Offline do Microsoft Defender",
+        "whereToClick": "Abra o menu Iniciar, escreva 'Segurança do Windows' e prima Enter.",
+        "whatToLookFor": "A secção 'Protecção contra vírus e ameaças'.",
+        "whatToSelect": "Clique em 'Opções de análise' e seleccione 'Análise do Microsoft Defender Antivírus (offline)'.",
+        "nextAction": "Clique em 'Analisar agora'. O computador vai reiniciar e executar uma verificação profunda antes de o Windows arrancar.",
+        "expectedResult": "Detecta e remove rootkits e ameaças persistentes que se ocultam enquanto o sistema operativo está em execução."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Activar o Acesso Controlado a Pastas contra ransomware",
+        "whereToClick": "Em 'Segurança do Windows' > 'Protecção contra vírus e ameaças'.",
+        "whatToLookFor": "No fundo da página, a opção 'Gerir proteção contra ransomware'.",
+        "whatToSelect": "Active o interruptor 'Acesso controlado a pastas'.",
+        "nextAction": "Se algum programa legítimo que utiliza for bloqueado ao tentar guardar em Documentos, utilize 'Permitir uma aplicação através do Acesso controlado a pastas'.",
+        "expectedResult": "Impede que aplicações desconhecidas ou maliciosas encriptem ou alterem os seus documentos e fotografias."
+      }
+    ],
+    "safetyWarnings": [
+      "Nunca instale dois antivírus em tempo real ao mesmo tempo; isso provoca lentidão severa e conflitos de sistema.",
+      "Desconfie sempre de páginas que exibem alertas falsos a pedir para ligar para números de apoio técnico ou descarregar 'limpadores urgentes'."
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support — Proteger o PC com o Segurança do Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Google Help — Proteger a sua conta contra phishing",
+        "url": "https://support.google.com/"
+      }
+    ]
+  },
+  {
+    "id": "vip-optimizacao-computadores",
+    "slug": "optimizacao-computadores",
+    "title": "Optimização de computadores",
+    "topic": "Desempenho",
+    "shortDescription": "Ajustes reais de desempenho sem scripts milagrosos: plano de energia, arranque, memória virtual e GPU.",
+    "description": "Muitos vídeos na Internet recomendam scripts que apagam componentes vitais do Windows. Este guia ensina exclusivamente optimizações seguras, reversíveis e documentadas que melhoram a fluidez e reduzem a latência.",
+    "difficulty": "Intermédio",
+    "estimatedTime": "15 a 20 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Controladores gráficos actualizados."
+    ],
+    "diagnosticChecklist": [
+      "Rever lista completa de aplicações de arranque.",
+      "Verificar o plano de energia activo e aplicações em segundo plano."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Reduzir aplicações em segundo plano e arranque automático",
+        "whereToClick": "Abra 'Definições' > 'Aplicações' > 'Arranque'.",
+        "whatToLookFor": "Programas classificados com 'Impacto elevado' ou 'Impacto médio'.",
+        "whatToSelect": "Desactive tudo o que não precisa de abrir automaticamente ao ligar o PC (ex.: plataformas de jogos, actualizadores de leitores PDF, chats secundários).",
+        "nextAction": "Mantenha activas apenas ferramentas de segurança e controladores de áudio ou touchpad.",
+        "expectedResult": "Diminui o tempo de arranque e liberta memória RAM logo após iniciar sessão."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Ajustar o modo de energia conforme a utilização",
+        "whereToClick": "Abra 'Definições' > 'Sistema' > 'Energia e bateria'.",
+        "whatToLookFor": "O menu suspenso 'Modo de energia'.",
+        "whatToSelect": "Para trabalhos pesados ligado à tomada, escolha 'Melhor desempenho'; para uso normal em bateria, mantenha 'Equilibrado'.",
+        "nextAction": "Evite manter 'Poupança de energia' permanente quando estiver ligado ao carregador, pois limita a frequência do processador.",
+        "expectedResult": "Garante que o processador trabalha na capacidade adequada sem estrangulamento artificial."
+      }
+    ],
+    "safetyWarnings": [
+      "Não execute ficheiros `.bat` ou scripts 'debloat' desconhecidos encontrados nas redes sociais; podem remover a Microsoft Store ou impedir futuras actualizações do Windows."
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support — Sugestões para melhorar o desempenho do PC no Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      }
+    ]
+  },
+  {
+    "id": "vip-instalacao-configuracao-so",
+    "slug": "instalacao-configuracao-sistemas-operativos",
+    "title": "Instalação e configuração de sistemas operativos",
+    "topic": "Implementação de Sistema",
+    "shortDescription": "Preparação profissional de pen USB de instalação oficial, criação de partição limpa e configuração pós-instalação.",
+    "description": "Instalar o sistema operativo de raiz requer planeamento para não perder dados nem instalar versões modificadas inseguras. Este guia cobre desde o descarregamento da ferramenta oficial da Microsoft até à sequência ideal de configuração inicial.",
+    "difficulty": "Avançado",
+    "estimatedTime": "45 a 90 minutos",
+    "appliesTo": "Windows 10 e Windows 11",
+    "verifiedDate": "Dezembro de 2026",
+    "prerequisites": [
+      "Pen USB com pelo menos 8 GB de capacidade (todo o conteúdo da pen será apagado).",
+      "Cópia de segurança externa completa de todos os ficheiros pessoais do computador de destino.",
+      "Ligação estável à Internet."
+    ],
+    "diagnosticChecklist": [
+      "Confirmar se a licença do Windows está associada à conta Microsoft ou ao hardware (UEFI).",
+      "Descarregar os controladores de Wi-Fi/Ethernet do fabricante para outra pasta antes de formatar."
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Criar suporte de instalação oficial com a Ferramenta de Criação de Suporte",
+        "whereToClick": "Aceda ao site oficial de transferências da Microsoft (via support.microsoft.com) e descarregue o 'Assistente de Criação de Suporte de Dados'.",
+        "whatToLookFor": "A opção 'Criar suporte de instalação (pen USB, DVD ou ficheiro ISO) para outro PC'.",
+        "whatToSelect": "Seleccione o idioma (Português), a edição correcta do Windows e escolha 'Unidade flash USB'.",
+        "nextAction": "Aguarde a transferência e gravação automática na pen USB (todo o conteúdo da pen será formatado).",
+        "expectedResult": "Fica com uma pen USB de arranque oficial, íntegra e livre de alterações de terceiros."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Configuração correcta após a primeira inicialização",
+        "whereToClick": "Após concluir o assistente inicial do Windows e chegar ao ambiente de trabalho, abra 'Definições' > 'Windows Update'.",
+        "whatToLookFor": "O botão 'Procurar actualizações' e a secção 'Opções avançadas' > 'Actualizações opcionais'.",
+        "whatToSelect": "Instale primeiro todas as actualizações do Windows Update e de controladores recomendados antes de instalar programas.",
+        "nextAction": "Reinicie quantas vezes forem pedidas e só depois restaure os seus documentos a partir da cópia de segurança.",
+        "expectedResult": "Garante um sistema estável, com controladores de vídeo, rede e chipset actualizados desde o primeiro dia."
+      }
+    ],
+    "safetyWarnings": [
+      "AVISO CRÍTICO DE PERDA DE DADOS: Uma instalação limpa apaga permanentemente todos os ficheiros, programas e contas da partição escolhida. Faça sempre cópia de segurança externa antes de iniciar.",
+      "Utilize exclusivamente imagens oficiais da Microsoft; nunca utilize versões 'lite' ou modificadas de sites não oficiais."
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support — Criar suporte de instalação para o Windows",
+        "url": "https://support.microsoft.com/pt-pt"
+      },
+      {
+        "name": "Dell Support — Guia de reinstalação do Windows",
+        "url": "https://www.dell.com/support/home/pt-pt"
+      }
+    ]
+  }
+]

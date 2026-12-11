@@ -1,0 +1,50 @@
+[
+  {
+    "id": "computadores",
+    "slug": "computadores",
+    "name": "Computadores (PC)",
+    "shortName": "Computadores",
+    "description": "Soluções para lentidão, ecrã azul, teclado, rato, aquecimento, espaço em disco, USB e áudio em portáteis e computadores de secretária.",
+    "illustrationKey": "computadores"
+  },
+  {
+    "id": "redes-internet",
+    "slug": "redes-internet",
+    "name": "Redes e Internet",
+    "shortName": "Redes e Internet",
+    "description": "Guias práticos para falhas de Wi-Fi, internet lenta, router inacessível, quedas frequentes de ligação e páginas que não carregam.",
+    "illustrationKey": "redes-internet"
+  },
+  {
+    "id": "impressoras",
+    "slug": "impressoras",
+    "name": "Impressoras",
+    "shortName": "Impressoras",
+    "description": "Ajuda para impressora offline, encravamento de papel, falhas de impressão, reconhecimento por cabo ou rede e instalação de controladores.",
+    "illustrationKey": "impressoras"
+  },
+  {
+    "id": "telemoveis",
+    "slug": "telemoveis",
+    "name": "Telemóveis",
+    "shortName": "Telemóveis",
+    "description": "Orientações para smartphones Android e iPhone com lentidão, bateria a descarregar depressa, carregamento, Wi-Fi e falta de espaço.",
+    "illustrationKey": "telemoveis"
+  },
+  {
+    "id": "sistemas-operativos",
+    "slug": "sistemas-operativos",
+    "name": "Sistemas Operativos",
+    "shortName": "Sistemas Operativos",
+    "description": "Procedimentos passo a passo para actualizar o Windows, instalar o sistema, actualizar controladores, criar cópias de segurança e libertar espaço.",
+    "illustrationKey": "sistemas-operativos"
+  },
+  {
+    "id": "programas-aplicacoes",
+    "slug": "programas-aplicacoes",
+    "name": "Programas e Aplicações",
+    "shortName": "Programas e Aplicações",
+    "description": "Resolução de erros em aplicações, programas que não abrem ou bloqueiam, actualizações e instalação ou desinstalação segura.",
+    "illustrationKey": "programas-aplicacoes"
+  }
+]

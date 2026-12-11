@@ -1,0 +1,6 @@
+{
+  "name": "TECHHELP — Centro de Ajuda Técnica",
+  "description": "Plataforma pública de suporte técnico e autoajuda com explicações simples, guias passo a passo e referências oficiais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
